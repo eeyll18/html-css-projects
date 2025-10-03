@@ -1,0 +1,34 @@
+@import "./variables.css";
+@import "./components/header.css";
+@import "./components/features.css";
+@import "./components/service-overview.css";
+@import "./components/management-tool.css";
+@import "./components/trust-container.css";
+@import "./components/dashboard-container.css";
+@import "./components/sales-modules.css";
+@import "./components/how-it-works.css";
+@import "./components/testimonial.css";
+@import "./components/pricing-section.css";
+@import "./components/footer.css";
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Jost", sans-serif;
+  overflow-x: hidden;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

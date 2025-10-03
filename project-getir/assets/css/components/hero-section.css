@@ -1,0 +1,344 @@
+.hero-section {
+  display: flex;
+  padding-top: 80px;
+  /* width: 100%; */
+  padding-left: 110px;
+  position: relative;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  bottom: 100px;
+  top: 10px;
+  right: 50%;
+  width: 40px;
+  height: 40px;
+
+  background-image: url("../../images/StarFour.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+
+  z-index: -1;
+}
+
+.hero-section::after {
+  content: "";
+  position: absolute;
+  top: 230px;
+  /* top: 30px; */
+  right: 45%;
+  width: 80px;
+  height: 80px;
+
+  background-image: url("../../images/StarFour2.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+
+  z-index: -1;
+}
+
+.hero-section .hero-content {
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+  gap: 40px;
+}
+
+.hero-section .hero-content .hero-content-header .title {
+  font-family: Anybody;
+  font-size: 70px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--hero-content-header-title);
+}
+
+.hero-section .hero-content .hero-content-header .title .highlight-text {
+  position: relative;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #e3f9e7;
+  font-size: 60px;
+  border: 5px solid #3cbd96;
+}
+
+.highlight-text::before,
+.highlight-text::after,
+.highlight-text-inner::before,
+.highlight-text-inner::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: #fff;
+  border: 3.5px solid #3cbd96;
+}
+
+.highlight-text-inner {
+  position: relative;
+  display: inline-block;
+}
+
+.highlight-text::before {
+  top: -8px;
+  left: -10px;
+}
+.highlight-text::after {
+  top: -8px;
+  right: -10px;
+}
+
+.highlight-text-inner::before {
+  bottom: -20px;
+  left: -30px;
+}
+.highlight-text-inner::after {
+  bottom: -20px;
+  right: -30px;
+}
+
+.hero-section .hero-content .hero-content-description {
+  width: 65%;
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 18px;
+  color: #777e90;
+  line-height: 40px;
+}
+
+/* .hero-section .hero-content .header-content-form {
+  display: flex;
+  position: relative;
+} */
+
+.hero-section .hero-content .header-content-form .form-wrapper {
+  display: flex;
+  position: relative;
+}
+
+.hero-section .hero-content .header-content-form .form-input {
+  background: none;
+  border: none;
+  background-color: #e2f5ef;
+  width: 50%;
+  padding-top: 19px;
+  padding-bottom: 19px;
+  padding-left: 38px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.hero-section .hero-content .header-content-form .form-btn {
+  cursor: pointer;
+  position: absolute;
+  left: 350px;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 13px;
+  padding-bottom: 13px;
+  padding-left: 40px;
+  padding-right: 40px;
+
+  background-color: #3cbd96;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 20px;
+  font-family: Lato;
+  border: 3px solid #169871;
+  box-shadow: 0px 4px 4px 0px #3cbd9640;
+
+  transition: opacity 0.2s;
+}
+
+.hero-section .hero-content .header-content-form .form-input:focus {
+  outline: none;
+}
+
+.hero-section .hero-content .header-content-form .form-input::placeholder {
+  font-size: 15px;
+  font-family: Lato;
+  color: #777e90;
+}
+
+.hero-section .hero-content .header-content-form .form-btn:hover {
+  opacity: 0.9;
+}
+
+.hero-section .hero-image .img-wrapper .img {
+  width: 100%;
+  max-width: 950px;
+  transform: translateY(-30px);
+}
+
+@media (max-width: 1240px) {
+  .hero-section .hero-content {
+    width: 100%;
+    gap: 20px;
+    padding-bottom: 1rem;
+  }
+
+  .hero-section .hero-content .hero-content-header .title {
+    font-size: 60px;
+  }
+
+  .hero-section .hero-content .hero-content-header .title .highlight-text {
+    font-size: 50px;
+  }
+
+  .hero-section .hero-content .hero-content-description {
+    font-size: 14px;
+    width: 80%;
+  }
+
+  .hero-section .hero-content .header-content-form .form-input {
+    width: 60%;
+    padding: 8px 30px;
+  }
+
+  .hero-section .hero-content .header-content-form .form-btn {
+    position: static;
+    padding: 8px 30px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1400px) {
+  .hero-section .hero-content .hero-content-header .title {
+    font-size: 48px;
+  }
+  .hero-section .hero-content .hero-content-header .title .highlight-text {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 992px) {
+  .hero-section {
+    gap: 50px;
+  }
+
+  .hero-section .hero-content .hero-content-header .title {
+    font-size: 40px;
+  }
+
+  .hero-section .hero-content .hero-content-header .title .highlight-text {
+    font-size: 30px;
+  }
+
+  .hero-section .hero-content .hero-content-description {
+    width: 100%;
+  }
+
+  .hero-section .hero-content .header-content-form .form-input {
+    width: 100%;
+    padding: 8px 30px;
+  }
+
+  .hero-section .hero-content .header-content-form .form-btn {
+    position: static;
+    padding: 8px 30px;
+    font-size: 14px;
+  }
+  .hero-section .hero-content .header-content-form .form-input::placeholder {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 50px 50px;
+    gap: 0;
+  }
+
+  .hero-section .hero-content {
+    justify-content: center;
+    /* padding-right: 90px; */
+    width: 100%;
+  }
+
+  .hero-image .img-wrapper .img {
+    display: none;
+  }
+
+  .hero-section .hero-content .hero-content-header .title {
+    font-size: 30px;
+  }
+
+  .hero-section .hero-content .hero-content-header .title .highlight-text {
+    font-size: 20px;
+  }
+
+  .hero-section .hero-content .header-content-form .form-input {
+    width: 100%;
+    padding: 8px 30px;
+  }
+
+  .hero-section .hero-content .header-content-form .form-input::placeholder {
+    font-size: 14px;
+  }
+
+  .hero-section .hero-content .hero-content-description {
+    width: 100%;
+  }
+
+  .hero-section .hero-content .header-content-form .form-btn {
+    position: static;
+    padding: 8px 30px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section .hero-content .header-content-form .form-input::placeholder {
+    font-size: 10px;
+  }
+
+  .hero-section::before {
+    display: none;
+  }
+
+  .hero-section::after {
+    display: none;
+  }
+}
+
+@media (max-width: 450px) {
+  .hero-section .hero-content .header-content-form .form-wrapper {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-section .hero-content .hero-content-header .title .highlight-text {
+    border: 1px solid #3cbd96;
+  }
+
+  .highlight-text::before,
+  .highlight-text::after,
+  .highlight-text-inner::before,
+  .highlight-text-inner::after {
+    width: 5px;
+    height: 5px;
+    border: 2px solid #3cbd96;
+  }
+
+  .highlight-text::before {
+    left: -5px;
+    top: -5px;
+  }
+
+  .highlight-text::after {
+    top: -5px;
+    right: -5px;
+  }
+
+  .highlight-text-inner::before {
+    bottom: -15px;
+    left: -25px;
+  }
+  .highlight-text-inner::after {
+    bottom: -15px;
+    right: -25px;
+  }
+}

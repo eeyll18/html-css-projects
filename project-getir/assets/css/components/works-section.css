@@ -1,0 +1,184 @@
+.works-section .container {
+  width: 100%;
+  max-width: 1300px;
+  margin: auto;
+  position: relative;
+}
+
+.works-section {
+  position: relative;
+  margin-bottom: 150px;
+}
+
+.works-section .container::before {
+  content: "";
+  position: absolute;
+  bottom: -90px;
+  left: -6%;
+  width: 40px;
+  height: 40px;
+
+  background-image: url("../../images/StarFour.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+
+  z-index: -1;
+}
+
+.works-section::after {
+  content: "";
+  position: absolute;
+  top: -35px;
+  right: 150px;
+  width: 80px;
+  height: 80px;
+
+  background-image: url("../../images/StarFour2.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+
+  z-index: -1;
+}
+
+.works-section::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  top: 400px;
+  right: 0%;
+  width: 152px;
+  height: 950px;
+
+  background-image: url("../../images/vector2.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+
+  z-index: -1;
+}
+
+.works-section-header {
+  margin-top: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+}
+
+.works-section-header .header-title {
+  font-family: Anybody;
+  /* font-size: 40px; */
+  font-size: 3rem; 
+  line-height: 56px;
+  color: var(--hero-content-header-title);
+}
+
+.works-section-header .header-description {
+  width: 100%;
+  max-width: 490px;
+}
+
+.works-section-header .header-description .description {
+  font-family: Lato;
+  color: #777e90;
+  font-size: 18px;
+}
+
+.steps-container {
+  margin-top: 140px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 100px;
+}
+
+.steps-container .step-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  position: relative;
+}
+
+.steps-container .step-card .step-card-icon {
+  background-color: #3cbd96;
+  width: 90px;
+  height: 90px;
+  border-radius: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.steps-container .step-card .step-card-num .num {
+  font-family: Lato;
+  color: #777e90;
+}
+
+.steps-container .step-card .step-card-title .title {
+  font-family: Anybody;
+  font-weight: 700;
+  color: #204945;
+  font-size: 20px;
+  line-height: 24px;
+}
+
+.steps-container .step-card .step-card-description .description {
+  text-align: center;
+  font-size: 15px;
+  color: #777e90;
+  font-family: Lato;
+}
+
+.step-card:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 15px;
+  right: -50px;
+  height: 240px;
+  border-right: 2px dotted #9757d766;
+}
+
+@media (max-width: 1120px) {
+  .works-section-header {
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 100px;
+  }
+  .steps-container {
+    margin-top: 100px;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 20px;
+  }
+
+   .step-card:not(:last-child)::after{
+    display: none;
+  }
+
+  .works-section::after{
+    display: none;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .works-section-header .header-title {
+    font-size: 28px;
+  }
+
+  .steps-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .steps-container .step-card .step-card-description .description {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .works-section-header .header-description .description{
+    font-size: 16px;
+  }
+
+ 
+}

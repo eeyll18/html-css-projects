@@ -1,0 +1,965 @@
+@use "../abstracts" as *;
+
+.trusted-by-section {
+  background-color: $primary-bg-color;
+
+  .trusted-by-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding-top: 100px;
+    padding-bottom: 80px;
+
+    @media (max-width: $breakpoint-lg) {
+      padding: 80px 20px;
+    }
+
+    .header {
+      .title {
+        text-align: center;
+        color: #ffffffb2;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 26px;
+        letter-spacing: -0.01%;
+      }
+    }
+
+    .trusted-companies-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: 10px;
+      justify-items: center;
+
+      @media (max-width: $breakpoint-lg) {
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+
+      @media (max-width: $breakpoint-md) {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .grid-item {
+        padding: 32px 40px;
+        border: 1px solid #ffffff26;
+        border-radius: 10px;
+
+        @media (max-width: $breakpoint-lg) {
+          padding-top: 32px;
+          padding-right: 10px;
+          padding-bottom: 32px;
+          padding-left: 10px;
+        }
+
+        .grid-item-img {
+          width: 155px;
+          height: 34px;
+
+          @media (max-width: $breakpoint-lg) {
+            max-width: 150px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.features-ai-section {
+  background-color: $primary-bg-color;
+  color: #fff;
+
+  .features-ai-container {
+    padding: 80px 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+
+    .header {
+      .title {
+        text-align: center;
+        max-width: 550px;
+        font-size: 32px;
+        font-weight: 500;
+        line-height: 38px;
+
+        @media (max-width: $breakpoint-md) {
+          font-size: 26px;
+          max-width: 345px;
+        }
+      }
+    }
+
+    .features-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 31px;
+
+      .card {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+
+        @media (max-width: $breakpoint-md) {
+          flex-direction: column;
+          gap: 31px;
+        }
+
+        &.card-reverse {
+          flex-direction: row-reverse;
+
+          @media (max-width: $breakpoint-md) {
+            flex-direction: column-reverse;
+          }
+        }
+
+        .card-content-left {
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 46px;
+          border: 1px solid #ffffff26;
+          border-radius: 10px;
+          padding: 40px;
+
+          @media (max-width: $breakpoint-md) {
+            padding: 40px 30px;
+            align-items: flex-start;
+          }
+
+          .card-description {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 259px;
+
+            .title {
+              font-size: 16px;
+              font-weight: 500;
+              line-height: 31px;
+              letter-spacing: -0.01%;
+            }
+
+            .description {
+              color: #ffffffb2;
+              font-size: 16px;
+              font-weight: 400;
+              line-height: 26px;
+              letter-spacing: -0.01%;
+            }
+          }
+        }
+
+        .card-image-right {
+          flex: 2;
+
+          .image-container-right {
+            position: relative;
+
+            .card-image {
+              border-radius: 10px;
+              height: 458px;
+
+              @media (max-width: 1120px) {
+                max-width: 480px;
+              }
+
+              @media (max-width: $breakpoint-md) {
+                max-width: 360px;
+              }
+            }
+
+            .card-image-content-right {
+              position: absolute;
+              bottom: 0;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              padding: 70px 40px;
+              display: flex;
+              border-radius: 10px;
+
+              flex-direction: column;
+              justify-content: flex-end;
+              gap: 10px;
+              background: linear-gradient(
+                179.77deg,
+                rgba(3, 1, 6, 0) 29.33%,
+                #361764 89.04%
+              );
+              color: #fff;
+
+              @media (max-width: 1120px) {
+                max-width: 700px;
+              }
+
+              @media (max-width: $breakpoint-md) {
+                max-width: 360px;
+                padding: 70px 30px;
+              }
+
+              .title {
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 31px;
+                letter-spacing: -0.01%;
+                max-width: 259px;
+              }
+
+              .description {
+                color: #ffffffb2;
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 26px;
+                letter-spacing: -0.01%;
+                max-width: 259px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.seo-features-section {
+  background-color: $primary-bg-color;
+  color: #fff;
+  background: linear-gradient(107.08deg, #190d2e 0.54%, #020103 99.46%);
+
+  .seo-features-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 76px 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 47px;
+
+    @media (max-width: 1140px) {
+      padding: 76px 30px;
+    }
+
+    .title-lg {
+      max-width: 355px;
+      font-size: 56px;
+      line-height: 65px;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+
+      @media (max-width: $breakpoint-lg) {
+        padding: 0 50px;
+        max-width: 450px;
+      }
+
+      @media (max-width: $breakpoint-md) {
+        font-size: 26px;
+      }
+    }
+
+    .features-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 40px;
+
+      @media (max-width: $breakpoint-lg) {
+        grid-template-columns: 1fr 1fr;
+        padding: 0 50px;
+      }
+
+      @media (max-width: $breakpoint-md) {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        max-width: 300px;
+
+        .title-container {
+          display: flex;
+          align-items: center;
+          gap: 5px;
+
+          .title {
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 31px;
+            letter-spacing: 0.01em;
+          }
+        }
+
+        .description {
+          font-size: 16px;
+          color: #ffffffb2;
+          font-weight: 400;
+          line-height: 26px;
+          letter-spacing: 0.01em;
+        }
+      }
+    }
+  }
+}
+
+.testimonials-section {
+  color: #fff;
+  background-color: $primary-bg-color;
+  position: relative;
+
+  // TODO: responsive
+  // çizgiler
+  &::before {
+    content: "";
+    position: absolute;
+    top: 250px;
+    left: 0;
+    width: 100%;
+    height: 401px;
+    pointer-events: none;
+
+    background-image: linear-gradient(
+        180deg,
+        #141315 0%,
+        #ffffff 16.5%,
+        #eaeaea 86.5%,
+        #020103 100%
+      ),
+      linear-gradient(
+        180deg,
+        #141315 0%,
+        #ffffff 16.5%,
+        #eaeaea 86.5%,
+        #020103 100%
+      );
+
+    background-repeat: no-repeat;
+    background-size: 1px 100%;
+    background-position: 29.8%, 44%;
+
+    @media (max-width: 1200px) {
+      background-position: 19.8%, 41%;
+    }
+
+    @media (max-width: $breakpoint-lg) {
+      top: 250px;
+      background-position: 15.8%, 40%;
+    }
+
+    @media (max-width: $breakpoint-md) {
+      top: 250px;
+      background-position: 34%, 66%;
+    }
+
+    @media (max-width: $breakpoint-sm) {
+      top: 250px;
+      background-position: 22%, 77%;
+    }
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 270px;
+    width: 990px;
+    height: 100%;
+    pointer-events: none;
+
+    background-image: linear-gradient(
+        90deg,
+        #141315 0%,
+        #ffffff 16.5%,
+        #eaeaea 86.5%,
+        #020103 100%
+      ),
+      linear-gradient(
+        90deg,
+        #141315 0%,
+        #ffffff 16.5%,
+        #eaeaea 86.5%,
+        #020103 100%
+      );
+
+    background-repeat: no-repeat;
+    background-size: 100% 1px;
+    background-position: 0 47%, 0 78%;
+
+    @media (max-width: 1200px) {
+      left: 100px;
+      width: 890px;
+    }
+
+    @media (max-width: $breakpoint-lg) {
+      left: 20px;
+      width: 790px;
+      background-position: 0 47%, 0 80%;
+    }
+
+    @media (max-width: $breakpoint-md) {
+      width: 510px;
+      left: 100px;
+      background-position: 0 34.5%, 0 59%;
+    }
+
+    @media (max-width: $breakpoint-sm) {
+      width: 360px;
+      left: 10px;
+      background-position: 0 34.5%, 0 58.9%;
+    }
+  }
+
+  .testimonial-container {
+    padding: 78px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    align-items: center;
+
+    .header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 28px;
+
+      .title {
+        font-size: 56px;
+        font-weight: 500;
+        line-height: 65px;
+        text-align: center;
+      }
+
+      .description {
+        font-size: 20px;
+        line-height: 31px;
+        letter-spacing: -0.01em;
+        max-width: 433px;
+        text-align: center;
+      }
+    }
+
+    .testimonial-card {
+      display: flex;
+      align-items: center;
+      gap: 60px;
+      padding: 76px 170px;
+      // border: 1px solid #ffffff26;
+
+      @media (max-width: $breakpoint-lg) {
+        padding: 50px;
+      }
+
+      @media (max-width: $breakpoint-md) {
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .testimonial-profile {
+        position: relative;
+
+        &::after {
+          content: "";
+          max-width: 217px;
+          max-height: 217px;
+          position: absolute;
+          inset: 0;
+          background: linear-gradient(to right, transparent, #8c45ff80);
+          border-radius: 20px;
+        }
+
+        .testimonial-img {
+          max-width: 217px;
+          object-fit: cover;
+          border-radius: 20px;
+          box-shadow: 0 0 150px #8c45ff80;
+
+          @media (max-width: $breakpoint-md) {
+            box-shadow: 0 0 190px 50px #8c45ff80;
+          }
+        }
+      }
+
+      .testimonial-info {
+        max-width: 340px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        .comment {
+          font-size: 23px;
+          font-weight: 500;
+          line-height: 34px;
+
+          @media (max-width: $breakpoint-lg) {
+            font-size: 20px;
+          }
+
+          @media (max-width: $breakpoint-md) {
+            text-align: center;
+          }
+        }
+
+        .author {
+          display: flex;
+          flex-direction: column;
+          gap: 5px;
+
+          @media (max-width: $breakpoint-md) {
+            text-align: center;
+          }
+
+          .name {
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 26px;
+          }
+
+          .title {
+            color: #ffffffb2;
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 26px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.pricing-section {
+  background-color: $primary-bg-color;
+  color: #fff;
+  padding: 78px 0;
+
+  .pricing-container {
+    width: 100%;
+    max-width: 940px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+    .header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 27px;
+
+      .title-container {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+
+        @media (max-width: $breakpoint-md) {
+          gap: 10px;
+        }
+
+        .title {
+          font-size: 56px;
+          font-weight: 500;
+          line-height: 65px;
+
+          @media (max-width: $breakpoint-md) {
+            font-size: 26px;
+          }
+        }
+
+        .description {
+          font-size: 20px;
+          line-height: 31px;
+          font-weight: 400;
+          max-width: 433px;
+
+          @media (max-width: $breakpoint-md) {
+            font-size: 18px;
+            max-width: 304px;
+          }
+        }
+      }
+
+      .header-btn {
+        display: flex;
+        gap: 5px;
+        align-items: center;
+
+        .btn {
+          background: #8c45ff;
+          width: 33px;
+          height: 20px;
+          border-radius: 30px;
+          position: relative;
+
+          .btn-point {
+            cursor: pointer;
+            position: absolute;
+            right: 2.4px;
+            top: 1.5px;
+            width: 16px;
+            height: 16px;
+            background-color: #fff;
+            border-radius: 50%;
+          }
+        }
+
+        .btn-text {
+          font-size: 16px;
+          color: #ffffff80;
+          line-height: 31px;
+          font-weight: 500;
+        }
+      }
+    }
+
+    .pricing-cards {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+
+      @media (max-width: $breakpoint-lg) {
+        justify-content: center;
+      }
+
+      @media (max-width: $breakpoint-md) {
+        flex-direction: column;
+      }
+
+      .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        // gap: 180px;
+        border: 1px solid #ffffff26;
+        border-radius: 10px;
+        padding: 20px;
+        width: 100%;
+        height: 504px;
+        // padding-right: 124px;
+
+        @media (max-width: $breakpoint-lg) {
+          max-width: 253px;
+        }
+
+        &.card-colored {
+          position: relative;
+          border: none;
+          background: linear-gradient(180deg, #010002 20%, #361764 100%);
+          box-shadow: 0px 0px 80px 30px #4e00bf69;
+
+          &::after {
+            content: "";
+            position: absolute;
+            top: 153px;
+            left: 0;
+            width: 100%;
+            height: 400px;
+
+            background: url("../images/grid-pattern-small.png");
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: 300px 300px;
+            opacity: 0.2;
+            z-index: 0;
+            pointer-events: none;
+
+            mask-image: linear-gradient(
+              to top,
+              rgba(0, 0, 0, 1) 0%,
+              rgba(0, 0, 0, 0) 100%
+            );
+
+            @media (max-width: $breakpoint-md) {
+              background-size: 200px 300px;
+            }
+
+            // background-image: repeating-linear-gradient(
+            //     to right,
+            //     rgba(128, 90, 213, 0.15) 0,
+            //     rgba(128, 90, 213, 0.15) 1px,
+            //     transparent 1px,
+            //     transparent 50px
+            //   ),
+            //   repeating-linear-gradient(
+            //     to bottom,
+            //     rgba(128, 90, 213, 0.15) 0,
+            //     rgba(128, 90, 213, 0.15) 1px,
+            //     transparent 1px,
+            //     transparent 50px
+            //   );
+
+            // üstteki border'ı maske
+            // mask-image: linear-gradient(to bottom, transparent 0%, black 50%);
+            // border-radius: inherit;
+            // pointer-events: none;
+            // z-index: 0;
+
+            // linear-gradient(to right, black 95%, transparent 100%);
+            // background-color: #fff;
+            // background-size: 10px 10px, 30px 30px;
+            // background-image:
+            //   linear-gradient(to bottom, transparent 5px, #fff 5px),
+            //   linear-gradient(to right, #ddd 1px, transparent 1px),
+            //   linear-gradient(to right, transparent 5px, #fff 5px),
+            //   linear-gradient(to bottom, #ddd 1px, transparent 1px);
+
+            // background-size: 50px 50px;
+          }
+
+          .card-bottom-btn {
+            position: relative;
+            z-index: 1;
+            .btn {
+              cursor: pointer;
+              background-color: #361764;
+              background-image: linear-gradient(to top, #8c45ff66, #8c45ff66);
+              transition: all 0.3s ease;
+
+              &:hover {
+                background-image: none;
+                background-color: #361764;
+              }
+            }
+          }
+        }
+
+        .card-top-body {
+          display: flex;
+          flex-direction: column;
+          gap: 40px;
+
+          .card-header {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+
+            border-bottom: 1px solid #282729;
+            padding-bottom: 20px;
+
+            .title {
+              font-size: 24px;
+              font-weight: 500;
+              line-height: 31px;
+            }
+
+            .price {
+              color: #ffffffb2;
+              font-size: 16px;
+              font-weight: 400;
+              line-height: 26px;
+            }
+          }
+
+          .card-info {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+
+            .info-list-item {
+              display: flex;
+              align-items: center;
+              gap: 5px;
+
+              .description {
+                font-size: 14px;
+                font-weight: 400;
+                line-height: 26px;
+              }
+            }
+          }
+        }
+
+        .card-bottom-btn {
+          .btn {
+            cursor: pointer;
+            width: 100%;
+            background: #3d3d3d66;
+            color: #fff;
+            padding: 6px 0;
+            border: 1px solid #ffffff26;
+            border-radius: 10px;
+            font-size: 14px;
+            line-height: 26px;
+            box-shadow: 0px 0px 6px 3px #ffffff40 inset;
+            transition: all 0.3s ease;
+
+            &:hover {
+              background-color: #020103;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.trial-section {
+  background-color: $primary-bg-color;
+  color: #fff;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-bottom: 69px;
+
+  // background-image: url(../images/grid-pattern.png);
+  //   background-repeat: no-repeat;
+  //   background-position: center;
+  //   background-size: cover;
+
+  @media (max-width: $breakpoint-lg) {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .trial-container {
+    position: relative;
+    padding-top: 120px;
+    padding-bottom: 120px;
+
+    border: 1px solid #ffffff26;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    background: linear-gradient(
+      180.17deg,
+      rgba(2, 1, 3, 0) 15.64%,
+      #020103 99.86%
+    );
+
+    /* yatay ortada, dikey üstte */
+    background: radial-gradient(
+      ellipse at 50% 0%,
+      #8c45ff7d 0%,
+      transparent 50%
+    );
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 450px;
+      background: url("../images/grid-pattern.png");
+      background-position: center;
+      background-repeat: no-repeat;
+      opacity: 0.2;
+      z-index: 0;
+      pointer-events: none;
+
+      mask-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 1) 0%,
+        rgba(0, 0, 0, 0) 100%
+      );
+
+      @media (max-width: $breakpoint-md) {
+        background-size: 450px 450px;
+      }
+    }
+
+    @media (max-width: $breakpoint-md) {
+      background: radial-gradient(
+        ellipse at 50% 0%,
+        #8c45ff7d 0%,
+        transparent 60%
+      );
+    }
+
+    .title-lg {
+      // padding-top: 100px;
+      font-size: 56px;
+      font-weight: 500;
+      line-height: 65px;
+      max-width: 420px;
+      text-align: center;
+
+      @media (max-width: $breakpoint-md) {
+        font-size: 36px;
+        line-height: 43px;
+      }
+    }
+
+    .input-container {
+      position: relative;
+
+      @media (max-width: $breakpoint-md) {
+        position: static;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .email-input {
+        background: transparent;
+        border: 1px solid #ffffff26;
+        border-radius: 8px;
+        padding: 16px 16px;
+        width: 401px;
+        color: #fff;
+        font-size: 14px;
+
+        &:focus {
+          outline: none;
+        }
+
+        &::placeholder {
+          font-size: 14px;
+          line-height: 26px;
+          color: #ffffff80;
+        }
+
+        @media (max-width: $breakpoint-md) {
+          max-width: 272px;
+        }
+      }
+
+      .submit-btn {
+        position: absolute;
+        top: 4px;
+        bottom: 4px;
+        right: 4px;
+        background: #fff;
+        color: #000;
+        border: none;
+        border-radius: 8px;
+        padding: 5px 15px;
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 31px;
+
+        @media (max-width: $breakpoint-md) {
+          position: static;
+        }
+      }
+    }
+
+    .trial-info {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: #ffffff80;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 26px;
+
+      .dot {
+        width: 3px;
+        height: 3px;
+        border-radius: 50%;
+        background-color: currentColor;
+      }
+    }
+  }
+}

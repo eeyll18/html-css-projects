@@ -1,0 +1,305 @@
+.how-it-works-container {
+  width: 100%;
+  max-width: 1300px;
+  margin: auto;
+
+  /* margin-right: 0; */
+
+  margin-bottom: 100px;
+}
+
+.how-it-works-container .container {
+  display: flex;
+  /* align-items: center; */
+  gap: 80px;
+}
+
+.how-it-works-section {
+  display: flex;
+  flex-direction: column;
+  gap: 37px;
+}
+
+.how-it-works-section .section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.how-it-works-section .section-header .title {
+  font-size: var(--heading-02-font-size);
+  font-weight: var(--heading-02-font-weight);
+  line-height: var(--heading-02-line-height);
+  color: var(--primary-03);
+}
+
+.how-it-works-section .section-header .description {
+  font-size: var(--heading-04-font-size);
+  font-weight: var(--heading-06-font-weight);
+  line-height: var(--heading-04-line-height);
+  color: var(--secondary-01);
+
+  max-width: 550px;
+}
+
+.how-it-works-section .section-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.how-it-works-section .section-steps .step {
+  display: flex;
+  gap: 20px;
+
+  padding: 30px 0;
+  padding-left: 10px;
+  padding-right: 30px;
+
+  /* border: 1px solid transparent;
+
+  border-radius: 30px;
+  border-image: linear-gradient(90deg, rgba(224, 224, 224, 0) 0%, #e0e0e0 100%)
+    1; */
+
+  position: relative;
+}
+
+.how-it-works-section .section-steps .step::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50px;
+  padding: 0.5px;
+
+  background: linear-gradient(90deg, rgba(224, 224, 224, 0) 0%, #e0e0e0 100%);
+
+  /* ortasını gizle */
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;  /*0.5lik alan kaldı*/
+
+  /* background-size: 200% 100%;
+  background-position: 0% 0;
+  animation: borderMove 3s linear infinite; */
+}
+
+/* @keyframes borderMove {
+  from {
+    background-position: 0% 0;
+  }
+  to {
+    background-position: 200% 0;
+  }
+} */
+
+.how-it-works-section .section-steps .step .step-num {
+  color: #47cfff;
+  font-size: var(--heading-02-font-size);
+  font-weight: var(--heading-02-font-weight);
+  line-height: var(--heading-02-line-height);
+}
+
+.how-it-works-section .section-steps .step .step-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.how-it-works-section .section-steps .step .step-info .title {
+  font-size: var(--heading-03-font-size);
+  font-weight: var(--heading-04-font-weight);
+  line-height: var(--heading-02-line-height);
+  color: var(--primary-03);
+}
+
+.how-it-works-section .section-steps .step .step-info .description {
+  font-size: var(--heading-04-font-size);
+  font-weight: var(--heading-06-font-weight);
+  line-height: var(--heading-04-line-height);
+  color: var(--secondary-01);
+
+  max-width: 450px;
+}
+
+.app-download-section{
+    background-color: #F6F6F6;
+    padding-right: 90px;
+    padding-left: 50px;
+
+    border-radius: 30px;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+
+
+}
+
+.app-download-section .app-info-card{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    /* max-width: 400px; */
+}
+
+.app-download-section .app-info-card .card-header .title{
+    font-size: var(--heading-02-font-size);
+    color: var(--primary-03);
+    line-height: var(--heading-02-line-height);
+    font-weight: var(--heading-02-font-weight);
+    max-width: 400px;
+
+}
+
+.app-download-section .app-info-card .card-info{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    max-width: 520px;
+}
+
+.app-download-section .app-info-card .card-info .card-info-title{
+    color: #3BA3C8;
+    font-weight: var(--heading-06-font-weight);
+    line-height: var(--heading-04-line-height);
+    font-size: var(--heading-03-font-size);
+}
+
+.app-download-section .app-info-card .card-info .card-info-description{
+    font-size: var(--heading-04-font-size);
+    color: var(--primary-03);
+    font-weight: var(--heading-06-font-weight);
+    line-height: var(--heading-04-line-height);
+}
+
+.app-download-section .app-info-card .card-actions{
+    display: flex;
+    gap: 26px;
+}
+
+.app-download-section .app-info-card .card-actions .ios-download,
+.app-download-section .app-info-card .card-actions .android-download{
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 0;
+    padding-left: 16px;
+    padding-right: 16px;
+
+    background: none;
+    border: none;
+    border-radius: 5px;
+
+    background-color: #000;
+    color: #fff;
+    font-family: Jost;
+
+    /* width: 240px; */
+
+}
+
+.app-download-section .app-info-card .card-actions .ios-download .btn-content,
+.app-download-section .app-info-card .card-actions .android-download .btn-content{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.app-download-section .app-info-card .card-actions .ios-download .btn-content .title,
+.app-download-section .app-info-card .card-actions .android-download .btn-content .title{
+    font-size: var(--heading-05-font-size);
+    font-weight: var(--heading-05-font-weight);
+}
+
+.app-download-section .app-info-card .card-actions .ios-download .btn-content .description,
+.app-download-section .app-info-card .card-actions .android-download .btn-content .description{
+    font-size: var(--heading-03-font-size);
+    font-weight: var(--heading-02-font-weight);
+}
+
+.phone-image-container {
+    position: absolute;
+    top: 70px;
+    right: -190px;
+    width: 50%;
+    height: 100%;
+    z-index: 1; 
+}
+
+
+@media (max-width:1024px) {
+    .phone-image-container{
+        display: none;
+    }
+
+    .how-it-works-container .container{
+        padding: 30px;
+        flex-direction: column;
+        /* align-items: center; */
+        /* justify-content: center; */
+    }
+
+    .how-it-works-section .section-header{
+        align-items: center;
+        text-align: center;
+    }
+
+    .how-it-works-section .section-steps{
+        align-items: center;
+    }
+
+    .app-download-section{
+        align-items: center;
+        justify-content: center;
+        padding-right: 50px;
+        padding-bottom: 40px;
+        padding-top: 40px;
+    }
+}
+
+
+@media (max-width:768px) {
+    .how-it-works-section .section-header .title{
+        font-size: var(--heading-03-font-size);
+    }
+
+    .how-it-works-section .section-header .description{
+        font-size: var(--heading-05-font-size);
+
+        max-width: 80%;
+    }
+
+    .how-it-works-section .section-steps .step .step-info .title{
+        font-size: var(--heading-04-font-size);
+    }
+
+    .how-it-works-section .section-steps .step .step-info .description{
+        font-size: var(--heading-05-font-size);
+    }
+
+    .how-it-works-section .section-steps .step .step-num{
+        font-size: var(--heading-04-font-size);
+    }
+
+    .app-download-section .app-info-card .card-header .title{
+        font-size: var(--heading-03-font-size);
+    }
+
+    .app-download-section .app-info-card .card-info .card-info-title{
+        font-size: var(--heading-04-font-size);
+    }
+    .app-download-section .app-info-card .card-actions{
+        flex-direction: column;
+    }
+    .app-download-section .app-info-card .card-actions .ios-download, .app-download-section .app-info-card .card-actions .android-download{
+        justify-content: center;
+        padding: 5px 5px;
+    }
+    .app-download-section .app-info-card .card-actions .ios-download .btn-content .description, .app-download-section .app-info-card .card-actions .android-download .btn-content .description{
+        font-size: 15px;
+    }
+}

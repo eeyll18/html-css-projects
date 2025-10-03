@@ -1,0 +1,228 @@
+.subscribe-section {
+  display: flex;
+  /* padding: 90px 0; */
+  margin: 120px 0;
+  justify-content: space-between;
+  /* align-items: center; */
+
+  position: relative;
+}
+
+.subscribe-section::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 250px;
+  /* border-radius: 50%; */
+  background-color: #1F413D;
+
+  top: -80px;
+  left: -100px;
+
+  filter: blur(90px);
+
+
+   z-index: -1;
+}
+
+.subscribe-section::after {
+  content: "";
+  position: absolute;
+  width: 345px;
+  height: 93px;
+  /* border-radius: 50%; */
+  background-color: #1A2652;
+
+  bottom: -90px;
+  left: 10px;
+
+  filter: blur(110px);
+
+
+   z-index: -1;
+}
+
+.subscribe-section .subscribe-images {
+  display: flex;
+  position: relative;
+}
+
+.subscribe-img-rotate {
+  /* width: 100%; */
+  width: 390px;
+  max-height: 376px;
+
+  transform: rotate(-11deg);
+  border-radius: 20px;
+}
+
+.subscribe-img {
+  width: 100%;
+  max-width: 282px;
+  min-width: 200px;
+  max-height: 348px;
+  position: absolute;
+  top: 70px;
+  right: -200px;
+}
+
+.subscribe-section .subscribe-content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 480px;
+}
+
+.subscribe-section .subscribe-content .subscribe-header {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.subscribe-section .subscribe-content .subscribe-header .title {
+  font-size: 48px;
+  color: #fffffd;
+  line-height: 120%;
+  font-weight: 600;
+}
+
+.subscribe-section .subscribe-content .subscribe-header .title .num {
+  color: var(--primary-yellow);
+}
+
+.subscribe-section .subscribe-content .subscribe-header .description {
+  font-size: 16px;
+  color: #fffffd;
+  line-height: 160%;
+  font-weight: 400;
+  max-width: 460px;
+  font-family: "Inter", sans-serif;
+}
+
+.subscribe-section .subscribe-input-container {
+  position: relative;
+  font-family: "Inter", sans-serif;
+  display: flex;
+}
+
+.subscribe-section .subscribe-input-container .email-input {
+  width: 100%;
+  padding: 19px 24px;
+
+  background: none;
+  border: none;
+  border-radius: 8px;
+  background-color: #131e3a;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+.subscribe-section .subscribe-input-container .email-input:focus {
+  outline: none;
+}
+
+.subscribe-section .subscribe-input-container .email-input::placeholder {
+  color: #fffffdb8;
+  font-size: 16px;
+}
+
+.subscribe-section .subscribe-input-container .btn-subscribe {
+  cursor: pointer;
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  bottom: 4px;
+  padding: 16px 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: none;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--primary-yellow);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+
+  transition: all 0.2s ease-in-out;
+}
+
+.subscribe-section .subscribe-input-container .btn-subscribe:hover {
+  background: transparent;
+}
+
+@media (max-width: 1024px) {
+  .subscribe-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 90px;
+  }
+
+  .subscribe-section .subscribe-images {
+    position: static;
+    display: flex;
+    gap: 10px;
+  }
+
+  .subscribe-img {
+    position: static;
+    transform: rotate(11deg);
+  }
+
+  .subscribe-img-rotate{
+    width: 100%;
+    max-width: 282px;
+  }
+}
+
+@media (max-width: 768px) {
+  .subscribe-section {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 90px;
+  }
+
+  .subscribe-section .subscribe-images {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .subscribe-img-rotate {
+    width: 100%;
+    max-width: 410px;
+    min-width: 200px;
+    /* transform: none; */
+  }
+
+  .subscribe-img {
+    transform: rotate(11deg);
+  }
+
+  .subscribe-section .subscribe-content {
+    padding: 0 30px;
+    justify-content: center;
+  }
+
+  .subscribe-section .subscribe-content .subscribe-header .title {
+    font-size: 36px;
+  }
+
+  .subscribe-section .subscribe-input-container .btn-subscribe {
+    padding: 17px 16px;
+  }
+
+
+.subscribe-section .subscribe-input-container .email-input::placeholder {
+  color: #fffffdb8;
+  font-size: 14px;
+}
+
+  .subscribe-section::before{
+    display: none;
+  }
+  
+}

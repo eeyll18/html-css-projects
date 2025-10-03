@@ -1,0 +1,162 @@
+@use "../abstracts" as *;
+
+.footer-section {
+  background-color: $primary-bg-color;
+  color: #fff;
+
+  border-top: 1px solid #ffffff26;
+
+  .footer-container {
+    padding-top: 50px;
+    padding-left: 45px;
+    padding-right: 100px;
+    padding-bottom: 40px;
+
+    @media (max-width: $breakpoint-md) {
+      padding: 45px;
+    }
+
+    display: flex;
+    justify-content: space-between;
+
+    @media (max-width: $breakpoint-md) {
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .footer-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+
+      @media (max-width: $breakpoint-md) {
+        flex-direction: row;
+      }
+
+      .footer-top-logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .footer-bottom-icons {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+
+        .icon {
+          cursor: pointer;
+          transition: all 0.3s ease;
+
+          &:hover path {
+            fill: #ddd;
+          }
+        }
+      }
+    }
+
+    .footer-right-links {
+      display: flex;
+      gap: 60px;
+
+      @media (max-width: $breakpoint-lg) {
+        gap: 40px;
+      }
+
+      @media (max-width: $breakpoint-md) {
+        flex-direction: column;
+        gap: 60px;
+      }
+
+      .footer-links-top {
+        display: flex;
+        gap: 60px;
+
+        @media (max-width: $breakpoint-lg) {
+          gap: 40px;
+        }
+
+        .links-container {
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+
+          .links-title {
+            font-size: 15px;
+            font-weight: 500;
+            line-height: 26px;
+          }
+
+          .links {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            @media (max-width: $breakpoint-lg) {
+              gap: 10px;
+            }
+
+            .link-item {
+              .link {
+                color: #ffffff80;
+                font-size: 15px;
+                line-height: 26px;
+                font-weight: 400;
+                transition: all 0.3s ease;
+
+                &:hover {
+                  color: #fff;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .footer-links-bottom {
+        display: flex;
+        gap: 60px;
+
+        @media (max-width: $breakpoint-lg) {
+          gap: 40px;
+        }
+
+        .links-container {
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+
+          .links-title {
+            font-size: 15px;
+            font-weight: 500;
+            line-height: 26px;
+          }
+
+          .links {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            @media (max-width: $breakpoint-lg) {
+              gap: 10px;
+            }
+
+            .link-item {
+              .link {
+                color: #ffffff80;
+                font-size: 15px;
+                line-height: 26px;
+                font-weight: 400;
+                transition: all 0.3s ease;
+
+                &:hover {
+                  color: #fff;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

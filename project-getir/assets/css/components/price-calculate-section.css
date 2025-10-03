@@ -1,0 +1,285 @@
+.price-calculate-section .container {
+  width: 100%;
+  max-width: 1300px;
+  margin: auto;
+  background-color: #e3f9e7;
+  border-radius: 46px;
+  padding-top: 6rem;
+  padding-left: 107px;
+  padding-right: 107px;
+  display: flex;
+  align-items: flex-start;
+  gap: 100px;
+}
+
+.price-calculate-section .container .header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.header-left .header-left-content {
+  width: 100%;
+  max-width: 515px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.header-left .header-left-content .title {
+  font-family: Anybody;
+  color: #204945;
+  /* font-size: 40px; */
+  font-size: 48px;
+}
+
+.header-left .header-left-content .description {
+  width: 100%;
+  max-width: 490px;
+  font-family: Lato;
+  color: #777e90;
+  font-size: 20px;
+}
+
+.price-calculate-section .container .form-right {
+  background-color: #ffffff;
+  box-shadow: 0px 4px 4px 0px #3cbd9638;
+  border-radius: 37px;
+  padding: 60px 60px;
+  width: 100%;
+  max-width: 710px;
+  height: 630px;
+}
+
+.price-calculate-section .container .form-right .form {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.price-calculate-section .container .form-right .form .form-group {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+}
+
+.price-calculate-section
+  .container
+  .form-right
+  .form
+  .form-group
+  .form-group-header {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.price-calculate-section
+  .container
+  .form-right
+  .form
+  .form-group
+  .form-group-header
+  .form-group-header-icon {
+  width: 46px;
+  height: 40px;
+  border-radius: 3px;
+  background-color: #3cbd96;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.price-calculate-section
+  .container
+  .form-right
+  .form
+  .form-group
+  .form-group-header
+  .form-group-header-title
+  .title {
+  font-family: Anybody;
+  color: #23262f;
+  font-size: 20px;
+}
+
+.price-calculate-section
+  .container
+  .form-right
+  .form
+  .form-group
+  .form-group-input {
+  display: flex;
+  width: 100%;
+  position: relative;
+}
+
+.price-calculate-section
+  .container
+  .form-right
+  .form
+  .form-group
+  .form-group-input
+  .input {
+  width: 100%;
+  background: none;
+  border: none;
+  border-bottom: 1px solid #777e904d;
+  line-height: 40px;
+}
+
+.price-calculate-section
+  .container
+  .form-right
+  .form
+  .form-group
+  .form-group-input
+  .input:focus {
+  outline: none;
+}
+
+.price-calculate-section
+  .container
+  .form-right
+  .form
+  .form-group
+  .form-group-input
+  .icon {
+  position: absolute;
+  right: 0;
+  bottom: 10px;
+}
+
+.calculate-btn .btn {
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 10px 30px;
+  background-color: #3cbd96;
+  border-radius: 10px;
+  color: #fff;
+
+  font-size: 16px;
+
+  box-shadow: 0px 4px 0px 0px #3cbd9640;
+
+  transition: opacity 0.2s;
+}
+
+.calculate-btn .btn:hover {
+  opacity: 0.9;
+}
+
+.form-group-select .select {
+  background: none;
+  border: none;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("../../icon/arrow.svg");
+  background-repeat: no-repeat;
+  background-position: right 5px center;
+  padding-right: 25px;
+  cursor: pointer;
+  width: 100%;
+  border-bottom: 1px solid #777e904d;
+  line-height: 40px;
+}
+
+.form-group-select .select:focus {
+  outline: none;
+}
+
+.form-group-select {
+  display: flex;
+  gap: 20px;
+}
+
+
+.form-group-select .select:invalid {
+  color: #777E90; 
+}
+
+.form-group-select .select {
+  color: #777E90; 
+}
+
+
+/* responsive */
+@media only screen and (max-width: 1200px) {
+  .price-calculate-section .container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .price-calculate-section .container .header-left .header-left-image {
+    display: none;
+  }
+
+  .price-calculate-section .container .header-left {
+    margin-bottom: 30px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .header-left .header-left-content {
+    align-items: center;
+    gap: 15px;
+  }
+
+  .header-left .header-left-content .title {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .header-left .header-left-content .description {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .price-calculate-section
+    .container
+    .form-right
+    .form
+    .form-group
+    .form-group-header
+    .form-group-header-title
+    .title {
+    font-size: 18px;
+  }
+
+  .price-calculate-section
+    .container
+    .form-right
+    .form
+    .form-group
+    .form-group-header
+    .form-group-header-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .price-calculate-section .container {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 3rem;
+  }
+
+  .price-calculate-section .container .form-right{
+    height: auto; 
+    padding: 40px 25px;
+    max-width: 100%; 
+    margin-bottom: 3rem;
+  }
+
+  .price-calculate-section .container .form-right .form {
+    gap: 30px;
+  }
+
+  .form-group-select {
+    flex-direction: column;
+    gap: 30px;
+  }
+}

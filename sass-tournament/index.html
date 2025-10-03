@@ -1,0 +1,1658 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MYKD</title>
+    <link rel="stylesheet" href="./assets/sass/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a href="#" class="scroll-top">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        height="20"
+        width="20"
+        viewBox="0 0 640 640"
+      >
+        <path
+          d="M342.6 81.4C330.1 68.9 309.8 68.9 297.3 81.4L137.3 241.4C124.8 253.9 124.8 274.2 137.3 286.7C149.8 299.2 170.1 299.2 182.6 286.7L288 181.3L288 552C288 569.7 302.3 584 320 584C337.7 584 352 569.7 352 552L352 181.3L457.4 286.7C469.9 299.2 490.2 299.2 502.7 286.7C515.2 274.2 515.2 253.9 502.7 241.4L342.7 81.4z"
+        />
+      </svg>
+    </a>
+    <header class="header-container">
+      <input type="checkbox" id="menu-toggle" class="menu-toggle-input" />
+      <input
+        type="checkbox"
+        id="mobil-menu-toggle"
+        class="mobil-menu-toggle-input"
+      />
+
+      <label for="menu-toggle" class="overlay"></label>
+      <label for="mobil-menu-toggle" class="mobil-menu-overlay"></label>
+
+      <nav class="navbar">
+        <div class="logo">
+          <a href="javascript:void(0)">
+            <img
+              width="170px"
+              height="40px"
+              src="./assets/images/logo.png"
+              alt="logo"
+            />
+          </a>
+        </div>
+
+        <ul class="nav-links">
+          <li class="nav-link has-dropdown">
+            <a href="#" class="link">HOME</a>
+            <ul class="dropdown-menu">
+              <li><a href="#">HOME ONE</a></li>
+              <li><a href="#">HOME TWO</a></li>
+            </ul>
+          </li>
+          <li class="nav-link"><a href="#" class="link">ABOUT US</a></li>
+          <li class="nav-link has-dropdown">
+            <a href="#" class="link">TOURNAMENT</a>
+            <ul class="dropdown-menu">
+              <li><a href="#">TOURNAMENT</a></li>
+              <li><a href="#">TOURNAMENT DETAILS</a></li>
+            </ul>
+          </li>
+          <li class="nav-link has-dropdown">
+            <a href="#" class="link">PAGES</a>
+            <ul class="dropdown-menu">
+              <li><a href="#">TOURNAMENT</a></li>
+              <li><a href="#">TOURNAMENT DETAILS</a></li>
+              <li><a href="#">TOURNAMENT DETAILS</a></li>
+              <li><a href="#">TOURNAMENT DETAILS</a></li>
+              <li><a href="#">TOURNAMENT DETAILS</a></li>
+              <li><a href="#">TOURNAMENT DETAILS</a></li>
+              <li><a href="#">TOURNAMENT DETAILS</a></li>
+              <li><a href="#">TOURNAMENT DETAILS</a></li>
+            </ul>
+          </li>
+          <li class="nav-link has-dropdown">
+            <a href="#" class="link">NEWS</a>
+            <ul class="dropdown-menu">
+              <li><a href="#">OUR BLOG</a></li>
+              <li><a href="#">BLOG DETAILS</a></li>
+            </ul>
+          </li>
+          <li class="nav-link"><a href="#" class="link">CONTACT</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <div class="search-icon">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M11.5 21C16.7467 21 21 16.7467 21 11.5C21 6.25329 16.7467 2 11.5 2C6.25329 2 2 6.25329 2 11.5C2 16.7467 6.25329 21 11.5 21Z"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M22 22L20 20"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <div class="actions-line"></div>
+
+          <div class="sign-btn">
+            <a
+              href="https://themedox.com/mykd/my-account/"
+              class="sign-btn-link"
+            >
+              <svg preserveAspectRatio="none" viewBox="0 0 157 48" fill="none">
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M131.75 2L155.75 25L131.75 47L148.75 24L131.75 2Z"
+                  fill="#45f882"
+                ></path>
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M25 1L1 24.5111L25 47L8 23.4889L25 1Z"
+                  fill="#45f882"
+                ></path>
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M24.75 1L0.75 25L23.75 47H131.75L155.75 25L131.75 1H24.75Z"
+                  stroke="#45f882"
+                  stroke-width="1.5"
+                ></path>
+              </svg>
+              <span class="title">~SIGN IN</span>
+            </a>
+          </div>
+
+          <label for="menu-toggle" class="hamburger-toggle-label">
+            <div class="hamburger-toggle-icon">
+              <span class="toggle-line small"></span>
+              <span class="toggle-line tall"></span>
+              <span class="toggle-line small-reverse"></span>
+            </div>
+          </label>
+
+          <label for="mobil-menu-toggle" class="mobil-menu-label">
+            <div class="mobil-menu-btn">
+              <svg
+                class="mobile-menu-bars"
+                xmlns="http://www.w3.org/2000/svg"
+                height="34"
+                width="34"
+                viewBox="0 0 640 640"
+              >
+                <path
+                  fill="#45f882"
+                  d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z"
+                />
+              </svg>
+            </div>
+          </label>
+        </div>
+      </nav>
+
+      <div class="offcanvas-menu">
+        <div class="offcanvas-header">
+          <div class="logo">
+            <img
+              class="logo-img"
+              height="40px"
+              src="./assets/images/logo.png"
+              alt="offcanvas-logo"
+            />
+          </div>
+          <label for="menu-toggle" class="close-btn">
+            <div class="offcanvas-close-toggle">X</div>
+          </label>
+        </div>
+        <div class="offcanvas-body">
+          <h2 class="title">
+            Best Seller of Month Ideas for
+            <span class="text-green">NFT Wallet</span>
+          </h2>
+          <div class="offcanvas-contact">
+            <h4 class="title">CONTACT US</h4>
+            <ul class="contact-links">
+              <li class="link-item">
+                <a href="tel:+9 333 222 5557" class="link">+9 333 222 5557</a>
+              </li>
+              <li class="link-item">
+                <a href="mailto:info@webmail.com" class="link"
+                  >info@webmail.com</a
+                >
+              </li>
+              <li class="link-item">New Central Park W7 Street ,New York</li>
+            </ul>
+          </div>
+
+          <div class="offcanvas-newsletter">
+            <h4 class="title">SUBSCRIBE</h4>
+            <div class="form-container">
+              <form class="form" action="#">
+                <input
+                  type="email"
+                  placeholder="Get News & Updates"
+                  class="form-input"
+                />
+                <button class="form-btn">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="28"
+                    width="28"
+                    viewBox="0 0 640 640"
+                    style="transform: rotate(45deg)"
+                  >
+                    <path
+                      fill="#45f882"
+                      d="M568.4 37.7C578.2 34.2 589 36.7 596.4 44C603.8 51.3 606.2 62.2 602.7 72L424.7 568.9C419.7 582.8 406.6 592 391.9 592C377.7 592 364.9 583.4 359.6 570.3L295.4 412.3C290.9 401.3 292.9 388.7 300.6 379.7L395.1 267.3C400.2 261.2 399.8 252.3 394.2 246.7C388.6 241.1 379.6 240.7 373.6 245.8L261.2 340.1C252.1 347.7 239.6 349.7 228.6 345.3L70.1 280.8C57 275.5 48.4 262.7 48.4 248.5C48.4 233.8 57.6 220.7 71.5 215.7L568.4 37.7z"
+                    />
+                  </svg>
+                </button>
+              </form>
+              <p class="description">
+                Subscribe dolor sitamet, consectetur adiping eli. Duis esollici
+                tudin augue.
+              </p>
+            </div>
+          </div>
+
+          <div class="offcanvas-social-icons">
+            <ul class="social-links">
+              <li class="link-item">
+                <a href="" class="link">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="20"
+                    width="20"
+                    viewBox="0 0 640 640"
+                  >
+                    <path
+                      fill="#ffffff"
+                      d="M523.4 215.7C523.7 220.2 523.7 224.8 523.7 229.3C523.7 368 418.1 527.9 225.1 527.9C165.6 527.9 110.4 510.7 64 480.8C72.4 481.8 80.6 482.1 89.3 482.1C138.4 482.1 183.5 465.5 219.6 437.3C173.5 436.3 134.8 406.1 121.5 364.5C128 365.5 134.5 366.1 141.3 366.1C150.7 366.1 160.1 364.8 168.9 362.5C120.8 352.8 84.8 310.5 84.8 259.5L84.8 258.2C98.8 266 115 270.9 132.2 271.5C103.9 252.7 85.4 220.5 85.4 184.1C85.4 164.6 90.6 146.7 99.7 131.1C151.4 194.8 229 236.4 316.1 240.9C314.5 233.1 313.5 225 313.5 216.9C313.5 159.1 360.3 112 418.4 112C448.6 112 475.9 124.7 495.1 145.1C518.8 140.6 541.6 131.8 561.7 119.8C553.9 144.2 537.3 164.6 515.6 177.6C536.7 175.3 557.2 169.5 576 161.4C561.7 182.2 543.8 200.7 523.4 215.7z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="" class="link">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="20"
+                    width="20"
+                    viewBox="0 0 640 640"
+                  >
+                    <path
+                      fill="#ffffff"
+                      d="M523.4 215.7C523.7 220.2 523.7 224.8 523.7 229.3C523.7 368 418.1 527.9 225.1 527.9C165.6 527.9 110.4 510.7 64 480.8C72.4 481.8 80.6 482.1 89.3 482.1C138.4 482.1 183.5 465.5 219.6 437.3C173.5 436.3 134.8 406.1 121.5 364.5C128 365.5 134.5 366.1 141.3 366.1C150.7 366.1 160.1 364.8 168.9 362.5C120.8 352.8 84.8 310.5 84.8 259.5L84.8 258.2C98.8 266 115 270.9 132.2 271.5C103.9 252.7 85.4 220.5 85.4 184.1C85.4 164.6 90.6 146.7 99.7 131.1C151.4 194.8 229 236.4 316.1 240.9C314.5 233.1 313.5 225 313.5 216.9C313.5 159.1 360.3 112 418.4 112C448.6 112 475.9 124.7 495.1 145.1C518.8 140.6 541.6 131.8 561.7 119.8C553.9 144.2 537.3 164.6 515.6 177.6C536.7 175.3 557.2 169.5 576 161.4C561.7 182.2 543.8 200.7 523.4 215.7z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="" class="link">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="20"
+                    width="20"
+                    viewBox="0 0 640 640"
+                  >
+                    <path
+                      fill="#ffffff"
+                      d="M523.4 215.7C523.7 220.2 523.7 224.8 523.7 229.3C523.7 368 418.1 527.9 225.1 527.9C165.6 527.9 110.4 510.7 64 480.8C72.4 481.8 80.6 482.1 89.3 482.1C138.4 482.1 183.5 465.5 219.6 437.3C173.5 436.3 134.8 406.1 121.5 364.5C128 365.5 134.5 366.1 141.3 366.1C150.7 366.1 160.1 364.8 168.9 362.5C120.8 352.8 84.8 310.5 84.8 259.5L84.8 258.2C98.8 266 115 270.9 132.2 271.5C103.9 252.7 85.4 220.5 85.4 184.1C85.4 164.6 90.6 146.7 99.7 131.1C151.4 194.8 229 236.4 316.1 240.9C314.5 233.1 313.5 225 313.5 216.9C313.5 159.1 360.3 112 418.4 112C448.6 112 475.9 124.7 495.1 145.1C518.8 140.6 541.6 131.8 561.7 119.8C553.9 144.2 537.3 164.6 515.6 177.6C536.7 175.3 557.2 169.5 576 161.4C561.7 182.2 543.8 200.7 523.4 215.7z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="" class="link">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="20"
+                    width="20"
+                    viewBox="0 0 640 640"
+                  >
+                    <path
+                      fill="#ffffff"
+                      d="M523.4 215.7C523.7 220.2 523.7 224.8 523.7 229.3C523.7 368 418.1 527.9 225.1 527.9C165.6 527.9 110.4 510.7 64 480.8C72.4 481.8 80.6 482.1 89.3 482.1C138.4 482.1 183.5 465.5 219.6 437.3C173.5 436.3 134.8 406.1 121.5 364.5C128 365.5 134.5 366.1 141.3 366.1C150.7 366.1 160.1 364.8 168.9 362.5C120.8 352.8 84.8 310.5 84.8 259.5L84.8 258.2C98.8 266 115 270.9 132.2 271.5C103.9 252.7 85.4 220.5 85.4 184.1C85.4 164.6 90.6 146.7 99.7 131.1C151.4 194.8 229 236.4 316.1 240.9C314.5 233.1 313.5 225 313.5 216.9C313.5 159.1 360.3 112 418.4 112C448.6 112 475.9 124.7 495.1 145.1C518.8 140.6 541.6 131.8 561.7 119.8C553.9 144.2 537.3 164.6 515.6 177.6C536.7 175.3 557.2 169.5 576 161.4C561.7 182.2 543.8 200.7 523.4 215.7z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="" class="link">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="20"
+                    width="20"
+                    viewBox="0 0 640 640"
+                  >
+                    <path
+                      fill="#ffffff"
+                      d="M523.4 215.7C523.7 220.2 523.7 224.8 523.7 229.3C523.7 368 418.1 527.9 225.1 527.9C165.6 527.9 110.4 510.7 64 480.8C72.4 481.8 80.6 482.1 89.3 482.1C138.4 482.1 183.5 465.5 219.6 437.3C173.5 436.3 134.8 406.1 121.5 364.5C128 365.5 134.5 366.1 141.3 366.1C150.7 366.1 160.1 364.8 168.9 362.5C120.8 352.8 84.8 310.5 84.8 259.5L84.8 258.2C98.8 266 115 270.9 132.2 271.5C103.9 252.7 85.4 220.5 85.4 184.1C85.4 164.6 90.6 146.7 99.7 131.1C151.4 194.8 229 236.4 316.1 240.9C314.5 233.1 313.5 225 313.5 216.9C313.5 159.1 360.3 112 418.4 112C448.6 112 475.9 124.7 495.1 145.1C518.8 140.6 541.6 131.8 561.7 119.8C553.9 144.2 537.3 164.6 515.6 177.6C536.7 175.3 557.2 169.5 576 161.4C561.7 182.2 543.8 200.7 523.4 215.7z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="" class="link">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="20"
+                    width="20"
+                    viewBox="0 0 640 640"
+                  >
+                    <path
+                      fill="#ffffff"
+                      d="M523.4 215.7C523.7 220.2 523.7 224.8 523.7 229.3C523.7 368 418.1 527.9 225.1 527.9C165.6 527.9 110.4 510.7 64 480.8C72.4 481.8 80.6 482.1 89.3 482.1C138.4 482.1 183.5 465.5 219.6 437.3C173.5 436.3 134.8 406.1 121.5 364.5C128 365.5 134.5 366.1 141.3 366.1C150.7 366.1 160.1 364.8 168.9 362.5C120.8 352.8 84.8 310.5 84.8 259.5L84.8 258.2C98.8 266 115 270.9 132.2 271.5C103.9 252.7 85.4 220.5 85.4 184.1C85.4 164.6 90.6 146.7 99.7 131.1C151.4 194.8 229 236.4 316.1 240.9C314.5 233.1 313.5 225 313.5 216.9C313.5 159.1 360.3 112 418.4 112C448.6 112 475.9 124.7 495.1 145.1C518.8 140.6 541.6 131.8 561.7 119.8C553.9 144.2 537.3 164.6 515.6 177.6C536.7 175.3 557.2 169.5 576 161.4C561.7 182.2 543.8 200.7 523.4 215.7z"
+                    />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="offcanvas-copyright">
+            <p class="description">
+              Copyright © 2023 - By <span class="text-green">MYKD</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mobil-menu">
+        <div class="header">
+          <div class="logo">
+            <img
+              height="40px"
+              src="./assets/images/logo.png"
+              alt="logo"
+              class="logo-img"
+            />
+          </div>
+
+          <label for="mobil-menu-toggle" class="close-btn">
+            <div class="close-toggle">X</div>
+          </label>
+        </div>
+
+        <div class="search-container">
+          <form action="#" class="form">
+            <input
+              type="text"
+              class="search-input"
+              placeholder="Search here..."
+            />
+            <button class="submit-btn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="20"
+                width="20"
+                viewBox="0 0 640 640"
+              >
+                <path
+                  fill="#ffffff"
+                  d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z"
+                />
+              </svg>
+            </button>
+          </form>
+        </div>
+
+        <ul class="nav-links">
+          <li class="nav-link-item">
+            <a href="#" class="link">HOME</a>
+            <div class="plus-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="20"
+                width="20"
+                viewBox="0 0 640 640"
+              >
+                <path
+                  fill="#ffffff"
+                  d="M352 128C352 110.3 337.7 96 320 96C302.3 96 288 110.3 288 128L288 288L128 288C110.3 288 96 302.3 96 320C96 337.7 110.3 352 128 352L288 352L288 512C288 529.7 302.3 544 320 544C337.7 544 352 529.7 352 512L352 352L512 352C529.7 352 544 337.7 544 320C544 302.3 529.7 288 512 288L352 288L352 128z"
+                />
+              </svg>
+            </div>
+          </li>
+          <li class="nav-link-item">
+            <a href="#" class="link">ABOUT US</a>
+          </li>
+          <li class="nav-link-item">
+            <a href="#" class="link">TOURNAMENT</a>
+            <div class="plus-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="20"
+                width="20"
+                viewBox="0 0 640 640"
+              >
+                <path
+                  fill="#ffffff"
+                  d="M352 128C352 110.3 337.7 96 320 96C302.3 96 288 110.3 288 128L288 288L128 288C110.3 288 96 302.3 96 320C96 337.7 110.3 352 128 352L288 352L288 512C288 529.7 302.3 544 320 544C337.7 544 352 529.7 352 512L352 352L512 352C529.7 352 544 337.7 544 320C544 302.3 529.7 288 512 288L352 288L352 128z"
+                />
+              </svg>
+            </div>
+          </li>
+          <li class="nav-link-item">
+            <a href="#" class="link">PAGES</a>
+            <div class="plus-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="20"
+                width="20"
+                viewBox="0 0 640 640"
+              >
+                <path
+                  fill="#ffffff"
+                  d="M352 128C352 110.3 337.7 96 320 96C302.3 96 288 110.3 288 128L288 288L128 288C110.3 288 96 302.3 96 320C96 337.7 110.3 352 128 352L288 352L288 512C288 529.7 302.3 544 320 544C337.7 544 352 529.7 352 512L352 352L512 352C529.7 352 544 337.7 544 320C544 302.3 529.7 288 512 288L352 288L352 128z"
+                />
+              </svg>
+            </div>
+          </li>
+          <li class="nav-link-item">
+            <a href="#" class="link">NEWS</a>
+            <div class="plus-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="20"
+                width="20"
+                viewBox="0 0 640 640"
+              >
+                <path
+                  fill="#ffffff"
+                  d="M352 128C352 110.3 337.7 96 320 96C302.3 96 288 110.3 288 128L288 288L128 288C110.3 288 96 302.3 96 320C96 337.7 110.3 352 128 352L288 352L288 512C288 529.7 302.3 544 320 544C337.7 544 352 529.7 352 512L352 352L512 352C529.7 352 544 337.7 544 320C544 302.3 529.7 288 512 288L352 288L352 128z"
+                />
+              </svg>
+            </div>
+          </li>
+          <li class="nav-link-item">
+            <a href="#" class="link">CONTACT</a>
+          </li>
+        </ul>
+
+        <div class="social-links">
+          <ul class="links">
+            <li class="link-item">
+              <a href="#" class="link">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                >
+                  <path
+                    fill="#ffffff"
+                    d="M240 363.3L240 576L356 576L356 363.3L442.5 363.3L460.5 265.5L356 265.5L356 230.9C356 179.2 376.3 159.4 428.7 159.4C445 159.4 458.1 159.8 465.7 160.6L465.7 71.9C451.4 68 416.4 64 396.2 64C289.3 64 240 114.5 240 223.4L240 265.5L174 265.5L174 363.3L240 363.3z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li class="link-item">
+              <a href="#" class="link">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                >
+                  <path
+                    fill="#ffffff"
+                    d="M240 363.3L240 576L356 576L356 363.3L442.5 363.3L460.5 265.5L356 265.5L356 230.9C356 179.2 376.3 159.4 428.7 159.4C445 159.4 458.1 159.8 465.7 160.6L465.7 71.9C451.4 68 416.4 64 396.2 64C289.3 64 240 114.5 240 223.4L240 265.5L174 265.5L174 363.3L240 363.3z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li class="link-item">
+              <a href="#" class="link">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                >
+                  <path
+                    fill="#ffffff"
+                    d="M240 363.3L240 576L356 576L356 363.3L442.5 363.3L460.5 265.5L356 265.5L356 230.9C356 179.2 376.3 159.4 428.7 159.4C445 159.4 458.1 159.8 465.7 160.6L465.7 71.9C451.4 68 416.4 64 396.2 64C289.3 64 240 114.5 240 223.4L240 265.5L174 265.5L174 363.3L240 363.3z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li class="link-item">
+              <a href="#" class="link">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                >
+                  <path
+                    fill="#ffffff"
+                    d="M240 363.3L240 576L356 576L356 363.3L442.5 363.3L460.5 265.5L356 265.5L356 230.9C356 179.2 376.3 159.4 428.7 159.4C445 159.4 458.1 159.8 465.7 160.6L465.7 71.9C451.4 68 416.4 64 396.2 64C289.3 64 240 114.5 240 223.4L240 265.5L174 265.5L174 363.3L240 363.3z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li class="link-item">
+              <a href="#" class="link">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                >
+                  <path
+                    fill="#ffffff"
+                    d="M240 363.3L240 576L356 576L356 363.3L442.5 363.3L460.5 265.5L356 265.5L356 230.9C356 179.2 376.3 159.4 428.7 159.4C445 159.4 458.1 159.8 465.7 160.6L465.7 71.9C451.4 68 416.4 64 396.2 64C289.3 64 240 114.5 240 223.4L240 265.5L174 265.5L174 363.3L240 363.3z"
+                  />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hero-section">
+        <div class="hero-content">
+          <h1 class="title">TOURNAMENT</h1>
+          <div class="hero-nav-menu">
+            <span class="menu-title">
+              <a href="#" class="menu-link"> MYKD </a>
+            </span>
+            <span class="arrow"> > </span>
+            <span class="page-name">TOURNAMENT</span>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <figure class="image-container">
+            <img
+              src="./assets/images/hero-section-img.png"
+              alt="hero-image"
+              class="image"
+            />
+          </figure>
+        </div>
+      </div>
+    </header>
+
+    <div class="main-container">
+      <section class="our-tournaments-section">
+        <div class="section-content">
+          <div class="section-header">
+            <span class="header-title">
+              <span>O</span>
+              <span>U</span>
+              <span>R</span>
+              <span> </span>
+              <span>T</span>
+              <span>O</span>
+              <span>U</span>
+              <span>R</span>
+              <span>N</span>
+              <span>A</span>
+              <span>M</span>
+              <span>E</span>
+              <span>N</span>
+              <span>T</span>
+            </span>
+            <h2 class="section-title">PLAY TO EARN GAMES</h2>
+          </div>
+          <div class="section-cards">
+            <div class="card">
+              <svg
+                class="main-bg"
+                x="0px"
+                y="0px"
+                preserveAspectRatio="none"
+                viewBox="0 0 357 533"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M2.00021 63H103C103 63 114.994 62.778 128 50C141.006 37.222 168.042 13.916 176 10C183.958 6.084 193 1.9 213 2C233 2.1 345 1 345 1C347.917 1.66957 350.51 3.33285 352.334 5.70471C354.159 8.07658 355.101 11.0093 355 14C355.093 25.1 356 515 356 515C356 515 357.368 529.61 343 530C328.632 530.39 15.0002 532 15.0002 532C15.0002 532 0.937211 535.85 1.00021 522C1.06321 508.15 2.00021 63 2.00021 63Z"
+                  fill="#19222B"
+                  stroke="#4C4C4C"
+                  stroke-width="0.25"
+                ></path>
+              </svg>
+
+              <svg
+                class="price-bg"
+                viewBox="0 0 166 56"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M0.00792892 55V11C0.00792892 11 -0.729072 0.988 12.0079 1C24.7449 1.012 160.008 0 160.008 0C160.008 0 172.491 1.863 161.008 10C148.995 18.512 115.008 48 115.008 48C115.008 48 110.021 55.238 90.0079 55C69.9949 54.762 0.00792892 55 0.00792892 55Z"
+                  fill="currentcolor"
+                ></path>
+              </svg>
+
+              <div class="card-price">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                >
+                  <path
+                    fill="#000000"
+                    d="M208.3 64L432.3 64C458.8 64 480.4 85.8 479.4 112.2C479.2 117.5 479 122.8 478.7 128L528.3 128C554.4 128 577.4 149.6 575.4 177.8C567.9 281.5 514.9 338.5 457.4 368.3C441.6 376.5 425.5 382.6 410.2 387.1C390 415.7 369 430.8 352.3 438.9L352.3 512L416.3 512C434 512 448.3 526.3 448.3 544C448.3 561.7 434 576 416.3 576L224.3 576C206.6 576 192.3 561.7 192.3 544C192.3 526.3 206.6 512 224.3 512L288.3 512L288.3 438.9C272.3 431.2 252.4 416.9 233 390.6C214.6 385.8 194.6 378.5 175.1 367.5C121 337.2 72.2 280.1 65.2 177.6C63.3 149.5 86.2 127.9 112.3 127.9L161.9 127.9C161.6 122.7 161.4 117.5 161.2 112.1C160.2 85.6 181.8 63.9 208.3 63.9zM165.5 176L113.1 176C119.3 260.7 158.2 303.1 198.3 325.6C183.9 288.3 172 239.6 165.5 176zM444 320.8C484.5 297 521.1 254.7 527.3 176L475 176C468.8 236.9 457.6 284.2 444 320.8z"
+                  />
+                </svg>
+                <span class="card-price-title">25000</span>
+              </div>
+
+              <div class="card-countdown">
+                <div class="count day-count">
+                  <span class="time">00</span>
+                  <span class="name">DAY</span>
+                </div>
+                <div class="count hour-count">
+                  <span class="time">00</span>
+                  <span class="name">HOUR</span>
+                </div>
+                <div class="count min-count">
+                  <span class="time">00</span>
+                  <span class="name">MIN</span>
+                </div>
+                <div class="count sec-count">
+                  <span class="time">00</span>
+                  <span class="name">SEC</span>
+                </div>
+              </div>
+
+              <div class="card-content">
+                <div class="card-caption">
+                  <span class="title-sm">TOURNAMENT</span>
+                  <h4 class="title-lg">OF WEEKLY</h4>
+                </div>
+
+                <div class="card-prize-place">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="20"
+                    width="20"
+                    viewBox="0 0 640 640"
+                  >
+                    <path
+                      fill="#ffbe18"
+                      d="M208.3 64L432.3 64C458.8 64 480.4 85.8 479.4 112.2C479.2 117.5 479 122.8 478.7 128L528.3 128C554.4 128 577.4 149.6 575.4 177.8C567.9 281.5 514.9 338.5 457.4 368.3C441.6 376.5 425.5 382.6 410.2 387.1C390 415.7 369 430.8 352.3 438.9L352.3 512L416.3 512C434 512 448.3 526.3 448.3 544C448.3 561.7 434 576 416.3 576L224.3 576C206.6 576 192.3 561.7 192.3 544C192.3 526.3 206.6 512 224.3 512L288.3 512L288.3 438.9C272.3 431.2 252.4 416.9 233 390.6C214.6 385.8 194.6 378.5 175.1 367.5C121 337.2 72.2 280.1 65.2 177.6C63.3 149.5 86.2 127.9 112.3 127.9L161.9 127.9C161.6 122.7 161.4 117.5 161.2 112.1C160.2 85.6 181.8 63.9 208.3 63.9zM165.5 176L113.1 176C119.3 260.7 158.2 303.1 198.3 325.6C183.9 288.3 172 239.6 165.5 176zM444 320.8C484.5 297 521.1 254.7 527.3 176L475 176C468.8 236.9 457.6 284.2 444 320.8z"
+                    />
+                  </svg>
+                  <span>3 PRIZE PLACES</span>
+                </div>
+
+                <ul class="card-list">
+                  <li class="card-list-item">
+                    <div class="list-item">
+                      <div class="list-item-left">
+                        <figure class="image-container">
+                          <img
+                            src="./assets/images/tournament01.jpg"
+                            alt="card-img"
+                            class="img"
+                          />
+                        </figure>
+                        <h6 class="item-name">BLACK NINJA</h6>
+                      </div>
+
+                      <div class="list-item-right">
+                        <span class="price"> $ 75000 </span>
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          height="16"
+                          width="16"
+                          viewBox="0 0 640 640"
+                        >
+                          <path
+                            fill="#ffbe18"
+                            d="M128 320L156.5 92C158.5 76 172.1 64 188.3 64L356.9 64C371.9 64 384 76.1 384 91.1C384 94.3 383.4 97.6 382.3 100.6L336 224L475.3 224C495.5 224 512 240.4 512 260.7C512 268.1 509.8 275.3 505.6 281.4L313.4 562.4C307.5 571 297.8 576.1 287.5 576.1L284.6 576.1C268.9 576.1 256.1 563.3 256.1 547.6C256.1 545.3 256.4 543 257 540.7L304 352L160 352C142.3 352 128 337.7 128 320z"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="card-list-item">
+                    <div class="list-item">
+                      <div class="list-item-left">
+                        <figure class="image-container">
+                          <img
+                            src="./assets/images/tournament02.jpg"
+                            alt="card-img"
+                            class="img"
+                          />
+                        </figure>
+                        <h6 class="item-name">FOXTIE MAX</h6>
+                      </div>
+
+                      <div class="list-item-right">
+                        <span class="price"> $ 65000 </span>
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          height="16"
+                          width="16"
+                          viewBox="0 0 640 640"
+                        >
+                          <path
+                            fill="#ffbe18"
+                            d="M128 320L156.5 92C158.5 76 172.1 64 188.3 64L356.9 64C371.9 64 384 76.1 384 91.1C384 94.3 383.4 97.6 382.3 100.6L336 224L475.3 224C495.5 224 512 240.4 512 260.7C512 268.1 509.8 275.3 505.6 281.4L313.4 562.4C307.5 571 297.8 576.1 287.5 576.1L284.6 576.1C268.9 576.1 256.1 563.3 256.1 547.6C256.1 545.3 256.4 543 257 540.7L304 352L160 352C142.3 352 128 337.7 128 320z"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="card-list-item">
+                    <div class="list-item">
+                      <div class="list-item-left">
+                        <figure class="image-container">
+                          <img
+                            src="./assets/images/tournament03.jpg"
+                            alt="card-img"
+                            class="img"
+                          />
+                        </figure>
+                        <h6 class="item-name">HOLAM DOXE</h6>
+                      </div>
+
+                      <div class="list-item-right">
+                        <span class="price"> $ 55000 </span>
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          height="16"
+                          width="16"
+                          viewBox="0 0 640 640"
+                        >
+                          <path
+                            fill="#ffbe18"
+                            d="M128 320L156.5 92C158.5 76 172.1 64 188.3 64L356.9 64C371.9 64 384 76.1 384 91.1C384 94.3 383.4 97.6 382.3 100.6L336 224L475.3 224C495.5 224 512 240.4 512 260.7C512 268.1 509.8 275.3 505.6 281.4L313.4 562.4C307.5 571 297.8 576.1 287.5 576.1L284.6 576.1C268.9 576.1 256.1 563.3 256.1 547.6C256.1 545.3 256.4 543 257 540.7L304 352L160 352C142.3 352 128 337.7 128 320z"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="card">
+              <svg
+                class="main-bg"
+                x="0px"
+                y="0px"
+                preserveAspectRatio="none"
+                viewBox="0 0 357 533"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M2.00021 63H103C103 63 114.994 62.778 128 50C141.006 37.222 168.042 13.916 176 10C183.958 6.084 193 1.9 213 2C233 2.1 345 1 345 1C347.917 1.66957 350.51 3.33285 352.334 5.70471C354.159 8.07658 355.101 11.0093 355 14C355.093 25.1 356 515 356 515C356 515 357.368 529.61 343 530C328.632 530.39 15.0002 532 15.0002 532C15.0002 532 0.937211 535.85 1.00021 522C1.06321 508.15 2.00021 63 2.00021 63Z"
+                  fill="#19222B"
+                  stroke="#4C4C4C"
+                  stroke-width="0.25"
+                ></path>
+              </svg>
+
+              <svg
+                class="price-bg"
+                viewBox="0 0 166 56"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M0.00792892 55V11C0.00792892 11 -0.729072 0.988 12.0079 1C24.7449 1.012 160.008 0 160.008 0C160.008 0 172.491 1.863 161.008 10C148.995 18.512 115.008 48 115.008 48C115.008 48 110.021 55.238 90.0079 55C69.9949 54.762 0.00792892 55 0.00792892 55Z"
+                  fill="#ffbe18"
+                ></path>
+              </svg>
+
+              <div class="card-price">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                >
+                  <path
+                    fill="#000000"
+                    d="M208.3 64L432.3 64C458.8 64 480.4 85.8 479.4 112.2C479.2 117.5 479 122.8 478.7 128L528.3 128C554.4 128 577.4 149.6 575.4 177.8C567.9 281.5 514.9 338.5 457.4 368.3C441.6 376.5 425.5 382.6 410.2 387.1C390 415.7 369 430.8 352.3 438.9L352.3 512L416.3 512C434 512 448.3 526.3 448.3 544C448.3 561.7 434 576 416.3 576L224.3 576C206.6 576 192.3 561.7 192.3 544C192.3 526.3 206.6 512 224.3 512L288.3 512L288.3 438.9C272.3 431.2 252.4 416.9 233 390.6C214.6 385.8 194.6 378.5 175.1 367.5C121 337.2 72.2 280.1 65.2 177.6C63.3 149.5 86.2 127.9 112.3 127.9L161.9 127.9C161.6 122.7 161.4 117.5 161.2 112.1C160.2 85.6 181.8 63.9 208.3 63.9zM165.5 176L113.1 176C119.3 260.7 158.2 303.1 198.3 325.6C183.9 288.3 172 239.6 165.5 176zM444 320.8C484.5 297 521.1 254.7 527.3 176L475 176C468.8 236.9 457.6 284.2 444 320.8z"
+                  />
+                </svg>
+                <span class="card-price-title">50000</span>
+              </div>
+
+              <div class="card-countdown">
+                <div class="count day-count">
+                  <span class="time">00</span>
+                  <span class="name">DAY</span>
+                </div>
+                <div class="count hour-count">
+                  <span class="time">00</span>
+                  <span class="name">HOUR</span>
+                </div>
+                <div class="count min-count">
+                  <span class="time">00</span>
+                  <span class="name">MIN</span>
+                </div>
+                <div class="count sec-count">
+                  <span class="time">00</span>
+                  <span class="name">SEC</span>
+                </div>
+              </div>
+
+              <div class="card-content">
+                <div class="card-caption lucky-card">
+                  <span class="title-sm">TOURNAMENT</span>
+                  <h4 style="color: #ffbe18" class="title-lg">LUCKY CARD</h4>
+                </div>
+
+                <div class="card-prize-place">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="20"
+                    width="20"
+                    viewBox="0 0 640 640"
+                  >
+                    <path
+                      fill="#ffbe18"
+                      d="M208.3 64L432.3 64C458.8 64 480.4 85.8 479.4 112.2C479.2 117.5 479 122.8 478.7 128L528.3 128C554.4 128 577.4 149.6 575.4 177.8C567.9 281.5 514.9 338.5 457.4 368.3C441.6 376.5 425.5 382.6 410.2 387.1C390 415.7 369 430.8 352.3 438.9L352.3 512L416.3 512C434 512 448.3 526.3 448.3 544C448.3 561.7 434 576 416.3 576L224.3 576C206.6 576 192.3 561.7 192.3 544C192.3 526.3 206.6 512 224.3 512L288.3 512L288.3 438.9C272.3 431.2 252.4 416.9 233 390.6C214.6 385.8 194.6 378.5 175.1 367.5C121 337.2 72.2 280.1 65.2 177.6C63.3 149.5 86.2 127.9 112.3 127.9L161.9 127.9C161.6 122.7 161.4 117.5 161.2 112.1C160.2 85.6 181.8 63.9 208.3 63.9zM165.5 176L113.1 176C119.3 260.7 158.2 303.1 198.3 325.6C183.9 288.3 172 239.6 165.5 176zM444 320.8C484.5 297 521.1 254.7 527.3 176L475 176C468.8 236.9 457.6 284.2 444 320.8z"
+                    />
+                  </svg>
+                  <span>10 PRIZE PLACES</span>
+                </div>
+
+                <ul class="card-list">
+                  <li class="card-list-item">
+                    <div class="list-item">
+                      <div class="list-item-left">
+                        <figure class="image-container">
+                          <img
+                            src="./assets/images/tournament01.jpg"
+                            alt="card-img"
+                            class="img"
+                          />
+                        </figure>
+                        <h6 class="item-name">BLACK NINJA</h6>
+                      </div>
+
+                      <div class="list-item-right">
+                        <span style="color: #ffbe18" class="price">
+                          $ 75000
+                        </span>
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          height="16"
+                          width="16"
+                          viewBox="0 0 640 640"
+                        >
+                          <path
+                            fill="#ffbe18"
+                            d="M128 320L156.5 92C158.5 76 172.1 64 188.3 64L356.9 64C371.9 64 384 76.1 384 91.1C384 94.3 383.4 97.6 382.3 100.6L336 224L475.3 224C495.5 224 512 240.4 512 260.7C512 268.1 509.8 275.3 505.6 281.4L313.4 562.4C307.5 571 297.8 576.1 287.5 576.1L284.6 576.1C268.9 576.1 256.1 563.3 256.1 547.6C256.1 545.3 256.4 543 257 540.7L304 352L160 352C142.3 352 128 337.7 128 320z"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="card-list-item">
+                    <div class="list-item">
+                      <div class="list-item-left">
+                        <figure class="image-container">
+                          <img
+                            src="./assets/images/tournament02.jpg"
+                            alt="card-img"
+                            class="img"
+                          />
+                        </figure>
+                        <h6 class="item-name">FOXTIE MAX</h6>
+                      </div>
+
+                      <div class="list-item-right">
+                        <span style="color: #ffbe18" class="price">
+                          $ 65000
+                        </span>
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          height="16"
+                          width="16"
+                          viewBox="0 0 640 640"
+                        >
+                          <path
+                            fill="#ffbe18"
+                            d="M128 320L156.5 92C158.5 76 172.1 64 188.3 64L356.9 64C371.9 64 384 76.1 384 91.1C384 94.3 383.4 97.6 382.3 100.6L336 224L475.3 224C495.5 224 512 240.4 512 260.7C512 268.1 509.8 275.3 505.6 281.4L313.4 562.4C307.5 571 297.8 576.1 287.5 576.1L284.6 576.1C268.9 576.1 256.1 563.3 256.1 547.6C256.1 545.3 256.4 543 257 540.7L304 352L160 352C142.3 352 128 337.7 128 320z"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="card-list-item">
+                    <div class="list-item">
+                      <div class="list-item-left">
+                        <figure class="image-container">
+                          <img
+                            src="./assets/images/tournament03.jpg"
+                            alt="card-img"
+                            class="img"
+                          />
+                        </figure>
+                        <h6 class="item-name">HOLAM DOXE</h6>
+                      </div>
+
+                      <div class="list-item-right">
+                        <span style="color: #ffbe18" class="price">
+                          $ 55000
+                        </span>
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          height="16"
+                          width="16"
+                          viewBox="0 0 640 640"
+                        >
+                          <path
+                            fill="#ffbe18"
+                            d="M128 320L156.5 92C158.5 76 172.1 64 188.3 64L356.9 64C371.9 64 384 76.1 384 91.1C384 94.3 383.4 97.6 382.3 100.6L336 224L475.3 224C495.5 224 512 240.4 512 260.7C512 268.1 509.8 275.3 505.6 281.4L313.4 562.4C307.5 571 297.8 576.1 287.5 576.1L284.6 576.1C268.9 576.1 256.1 563.3 256.1 547.6C256.1 545.3 256.4 543 257 540.7L304 352L160 352C142.3 352 128 337.7 128 320z"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="card">
+              <svg
+                class="main-bg"
+                x="0px"
+                y="0px"
+                preserveAspectRatio="none"
+                viewBox="0 0 357 533"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M2.00021 63H103C103 63 114.994 62.778 128 50C141.006 37.222 168.042 13.916 176 10C183.958 6.084 193 1.9 213 2C233 2.1 345 1 345 1C347.917 1.66957 350.51 3.33285 352.334 5.70471C354.159 8.07658 355.101 11.0093 355 14C355.093 25.1 356 515 356 515C356 515 357.368 529.61 343 530C328.632 530.39 15.0002 532 15.0002 532C15.0002 532 0.937211 535.85 1.00021 522C1.06321 508.15 2.00021 63 2.00021 63Z"
+                  fill="#19222B"
+                  stroke="#4C4C4C"
+                  stroke-width="0.25"
+                ></path>
+              </svg>
+
+              <svg
+                class="price-bg"
+                viewBox="0 0 166 56"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M0.00792892 55V11C0.00792892 11 -0.729072 0.988 12.0079 1C24.7449 1.012 160.008 0 160.008 0C160.008 0 172.491 1.863 161.008 10C148.995 18.512 115.008 48 115.008 48C115.008 48 110.021 55.238 90.0079 55C69.9949 54.762 0.00792892 55 0.00792892 55Z"
+                  fill="currentcolor"
+                ></path>
+              </svg>
+
+              <div class="card-price">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                >
+                  <path
+                    fill="#000000"
+                    d="M208.3 64L432.3 64C458.8 64 480.4 85.8 479.4 112.2C479.2 117.5 479 122.8 478.7 128L528.3 128C554.4 128 577.4 149.6 575.4 177.8C567.9 281.5 514.9 338.5 457.4 368.3C441.6 376.5 425.5 382.6 410.2 387.1C390 415.7 369 430.8 352.3 438.9L352.3 512L416.3 512C434 512 448.3 526.3 448.3 544C448.3 561.7 434 576 416.3 576L224.3 576C206.6 576 192.3 561.7 192.3 544C192.3 526.3 206.6 512 224.3 512L288.3 512L288.3 438.9C272.3 431.2 252.4 416.9 233 390.6C214.6 385.8 194.6 378.5 175.1 367.5C121 337.2 72.2 280.1 65.2 177.6C63.3 149.5 86.2 127.9 112.3 127.9L161.9 127.9C161.6 122.7 161.4 117.5 161.2 112.1C160.2 85.6 181.8 63.9 208.3 63.9zM165.5 176L113.1 176C119.3 260.7 158.2 303.1 198.3 325.6C183.9 288.3 172 239.6 165.5 176zM444 320.8C484.5 297 521.1 254.7 527.3 176L475 176C468.8 236.9 457.6 284.2 444 320.8z"
+                  />
+                </svg>
+                <span class="card-price-title">25000</span>
+              </div>
+
+              <div class="card-countdown">
+                <div class="count day-count">
+                  <span class="time">00</span>
+                  <span class="name">DAY</span>
+                </div>
+                <div class="count hour-count">
+                  <span class="time">00</span>
+                  <span class="name">HOUR</span>
+                </div>
+                <div class="count min-count">
+                  <span class="time">00</span>
+                  <span class="name">MIN</span>
+                </div>
+                <div class="count sec-count">
+                  <span class="time">00</span>
+                  <span class="name">SEC</span>
+                </div>
+              </div>
+
+              <div class="card-content">
+                <div class="card-caption">
+                  <span class="title-sm">TOURNAMENT</span>
+                  <h4 class="title-lg">OF WEEKLY</h4>
+                </div>
+
+                <div class="card-prize-place">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="20"
+                    width="20"
+                    viewBox="0 0 640 640"
+                  >
+                    <path
+                      fill="#ffbe18"
+                      d="M208.3 64L432.3 64C458.8 64 480.4 85.8 479.4 112.2C479.2 117.5 479 122.8 478.7 128L528.3 128C554.4 128 577.4 149.6 575.4 177.8C567.9 281.5 514.9 338.5 457.4 368.3C441.6 376.5 425.5 382.6 410.2 387.1C390 415.7 369 430.8 352.3 438.9L352.3 512L416.3 512C434 512 448.3 526.3 448.3 544C448.3 561.7 434 576 416.3 576L224.3 576C206.6 576 192.3 561.7 192.3 544C192.3 526.3 206.6 512 224.3 512L288.3 512L288.3 438.9C272.3 431.2 252.4 416.9 233 390.6C214.6 385.8 194.6 378.5 175.1 367.5C121 337.2 72.2 280.1 65.2 177.6C63.3 149.5 86.2 127.9 112.3 127.9L161.9 127.9C161.6 122.7 161.4 117.5 161.2 112.1C160.2 85.6 181.8 63.9 208.3 63.9zM165.5 176L113.1 176C119.3 260.7 158.2 303.1 198.3 325.6C183.9 288.3 172 239.6 165.5 176zM444 320.8C484.5 297 521.1 254.7 527.3 176L475 176C468.8 236.9 457.6 284.2 444 320.8z"
+                    />
+                  </svg>
+                  <span>50 PRIZE PLACES</span>
+                </div>
+
+                <ul class="card-list">
+                  <li class="card-list-item">
+                    <div class="list-item">
+                      <div class="list-item-left">
+                        <figure class="image-container">
+                          <img
+                            src="./assets/images/tournament01.jpg"
+                            alt="card-img"
+                            class="img"
+                          />
+                        </figure>
+                        <h6 class="item-name">BLACK NINJA</h6>
+                      </div>
+
+                      <div class="list-item-right">
+                        <span class="price"> $ 75000 </span>
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          height="16"
+                          width="16"
+                          viewBox="0 0 640 640"
+                        >
+                          <path
+                            fill="#ffbe18"
+                            d="M128 320L156.5 92C158.5 76 172.1 64 188.3 64L356.9 64C371.9 64 384 76.1 384 91.1C384 94.3 383.4 97.6 382.3 100.6L336 224L475.3 224C495.5 224 512 240.4 512 260.7C512 268.1 509.8 275.3 505.6 281.4L313.4 562.4C307.5 571 297.8 576.1 287.5 576.1L284.6 576.1C268.9 576.1 256.1 563.3 256.1 547.6C256.1 545.3 256.4 543 257 540.7L304 352L160 352C142.3 352 128 337.7 128 320z"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="card-list-item">
+                    <div class="list-item">
+                      <div class="list-item-left">
+                        <figure class="image-container">
+                          <img
+                            src="./assets/images/tournament02.jpg"
+                            alt="card-img"
+                            class="img"
+                          />
+                        </figure>
+                        <h6 class="item-name">FOXTIE MAX</h6>
+                      </div>
+
+                      <div class="list-item-right">
+                        <span class="price"> $ 65000 </span>
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          height="16"
+                          width="16"
+                          viewBox="0 0 640 640"
+                        >
+                          <path
+                            fill="#ffbe18"
+                            d="M128 320L156.5 92C158.5 76 172.1 64 188.3 64L356.9 64C371.9 64 384 76.1 384 91.1C384 94.3 383.4 97.6 382.3 100.6L336 224L475.3 224C495.5 224 512 240.4 512 260.7C512 268.1 509.8 275.3 505.6 281.4L313.4 562.4C307.5 571 297.8 576.1 287.5 576.1L284.6 576.1C268.9 576.1 256.1 563.3 256.1 547.6C256.1 545.3 256.4 543 257 540.7L304 352L160 352C142.3 352 128 337.7 128 320z"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="card-list-item">
+                    <div class="list-item">
+                      <div class="list-item-left">
+                        <figure class="image-container">
+                          <img
+                            src="./assets/images/tournament03.jpg"
+                            alt="card-img"
+                            class="img"
+                          />
+                        </figure>
+                        <h6 class="item-name">HOLAM DOXE</h6>
+                      </div>
+
+                      <div class="list-item-right">
+                        <span class="price"> $ 55000 </span>
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          height="16"
+                          width="16"
+                          viewBox="0 0 640 640"
+                        >
+                          <path
+                            fill="#ffbe18"
+                            d="M128 320L156.5 92C158.5 76 172.1 64 188.3 64L356.9 64C371.9 64 384 76.1 384 91.1C384 94.3 383.4 97.6 382.3 100.6L336 224L475.3 224C495.5 224 512 240.4 512 260.7C512 268.1 509.8 275.3 505.6 281.4L313.4 562.4C307.5 571 297.8 576.1 287.5 576.1L284.6 576.1C268.9 576.1 256.1 563.3 256.1 547.6C256.1 545.3 256.4 543 257 540.7L304 352L160 352C142.3 352 128 337.7 128 320z"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="active-tournament-section">
+        <div class="section-container">
+          <div class="section-header">
+            <div class="title-left">
+              <span class="title-sm">
+                <span>T</span>
+                <span>O</span>
+                <span>U</span>
+                <span>R</span>
+                <span>N</span>
+                <span>A</span>
+                <span>M</span>
+                <span>E</span>
+                <span>N</span>
+                <span>T</span>
+                <span> </span>
+                <span>L</span>
+                <span>I</span>
+                <span>S</span>
+                <span>T</span>
+              </span>
+              <h2 class="title-lg">ACTIVE TOURNAMENT</h2>
+            </div>
+            <div class="header-btn">
+              <button class="btn">EXPLORE MORE</button>
+            </div>
+          </div>
+
+          <div class="section-cards">
+            <div class="card">
+              <svg
+                class="background-svg"
+                xmlns="http://www.w3.org/2000/svg"
+                x="0px"
+                y="0px"
+                preserveAspectRatio="none"
+                viewBox="0 0 1116.562 163.37"
+              >
+                <path
+                  fill="#19222b"
+                  stroke="#4c4c4c"
+                  stroke-width="0.25px"
+                  class="background-path"
+                  d="M708,1784l28-27s4.11-5.76,18-6,702-1,702-1a37.989,37.989,0,0,1,16,9c7.47,7.08,37,33,37,33s9.02,9.47,9,18,0,42,0,42-0.19,9.43-11,19-32,30-32,30-5.53,11.76-21,12-985,0-985,0a42.511,42.511,0,0,1-26-13c-11.433-12.14-34-32-34-32s-6.29-5.01-7-17,0-43,0-43-1-5.42,12-18,34-32,34-32,10.4-8.28,19-8,76,0,76,0a44.661,44.661,0,0,1,21,11c9.268,8.95,22,22,22,22Z"
+                  transform="translate(-401.563 -1749.875)"
+                ></path>
+              </svg>
+              <div class="card-content">
+                <div class="card-content-top-container">
+                  <div class="card-content-image">
+                    <figure class="image-container">
+                      <img
+                        src="./assets/images/tournament_thumb01.png"
+                        alt="tournament-thumb"
+                        class="img"
+                      />
+                    </figure>
+                  </div>
+
+                  <div class="card-content-name">
+                    <h5 class="team-name">FOXTIE MAX</h5>
+                    <span class="status">
+                      <div class="point"></div>
+                      ONLINE
+                    </span>
+                  </div>
+                </div>
+
+                <div class="card-content-bottom-container">
+                  <div class="card-content-prize">
+                    <h6 class="title">PRIZE</h6>
+                    <div class="prize-icon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        width="20"
+                        viewBox="0 0 640 640"
+                      >
+                        <path
+                          fill="#45f882"
+                          d="M208.3 64L432.3 64C458.8 64 480.4 85.8 479.4 112.2C479.2 117.5 479 122.8 478.7 128L528.3 128C554.4 128 577.4 149.6 575.4 177.8C567.9 281.5 514.9 338.5 457.4 368.3C441.6 376.5 425.5 382.6 410.2 387.1C390 415.7 369 430.8 352.3 438.9L352.3 512L416.3 512C434 512 448.3 526.3 448.3 544C448.3 561.7 434 576 416.3 576L224.3 576C206.6 576 192.3 561.7 192.3 544C192.3 526.3 206.6 512 224.3 512L288.3 512L288.3 438.9C272.3 431.2 252.4 416.9 233 390.6C214.6 385.8 194.6 378.5 175.1 367.5C121 337.2 72.2 280.1 65.2 177.6C63.3 149.5 86.2 127.9 112.3 127.9L161.9 127.9C161.6 122.7 161.4 117.5 161.2 112.1C160.2 85.6 181.8 63.9 208.3 63.9zM165.5 176L113.1 176C119.3 260.7 158.2 303.1 198.3 325.6C183.9 288.3 172 239.6 165.5 176zM444 320.8C484.5 297 521.1 254.7 527.3 176L475 176C468.8 236.9 457.6 284.2 444 320.8z"
+                        ></path>
+                      </svg>
+                      <span> $75000 </span>
+                    </div>
+                  </div>
+
+                  <div class="card-content-time">
+                    <h6 class="title">TIME</h6>
+                    <div class="time-container">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        width="20"
+                        viewBox="0 0 640 640"
+                      >
+                        <path
+                          fill="#b5b7ba"
+                          d="M320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320C64 178.6 178.6 64 320 64zM296 184L296 320C296 328 300 335.5 306.7 340L402.7 404C413.7 411.4 428.6 408.4 436 397.3C443.4 386.2 440.4 371.4 429.3 364L344 307.2L344 184C344 170.7 333.3 160 320 160C306.7 160 296 170.7 296 184z"
+                        />
+                      </svg>
+                      <span class="time">10H : 15M</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="card-content-live">
+                  <a href="#" class="live-link">
+                    LIVE NOW
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="20"
+                      width="20"
+                      viewBox="0 0 640 640"
+                    >
+                      <path
+                        fill="#b5b7ba"
+                        d="M64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320zM252.3 211.1C244.7 215.3 240 223.4 240 232L240 408C240 416.7 244.7 424.7 252.3 428.9C259.9 433.1 269.1 433 276.6 428.4L420.6 340.4C427.7 336 432.1 328.3 432.1 319.9C432.1 311.5 427.7 303.8 420.6 299.4L276.6 211.4C269.2 206.9 259.9 206.7 252.3 210.9z"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <svg
+                class="background-svg"
+                xmlns="http://www.w3.org/2000/svg"
+                x="0px"
+                y="0px"
+                preserveAspectRatio="none"
+                viewBox="0 0 1116.562 163.37"
+              >
+                <path
+                  fill="#19222b"
+                  stroke="#4c4c4c"
+                  stroke-width="0.25px"
+                  class="background-path"
+                  d="M708,1784l28-27s4.11-5.76,18-6,702-1,702-1a37.989,37.989,0,0,1,16,9c7.47,7.08,37,33,37,33s9.02,9.47,9,18,0,42,0,42-0.19,9.43-11,19-32,30-32,30-5.53,11.76-21,12-985,0-985,0a42.511,42.511,0,0,1-26-13c-11.433-12.14-34-32-34-32s-6.29-5.01-7-17,0-43,0-43-1-5.42,12-18,34-32,34-32,10.4-8.28,19-8,76,0,76,0a44.661,44.661,0,0,1,21,11c9.268,8.95,22,22,22,22Z"
+                  transform="translate(-401.563 -1749.875)"
+                ></path>
+              </svg>
+              <div class="card-content">
+                <div class="card-content-top-container">
+                  <div class="card-content-image">
+                    <figure class="image-container">
+                      <img
+                        src="./assets/images/tournament_thumb02.png"
+                        alt="tournament-thumb"
+                        class="img"
+                      />
+                    </figure>
+                  </div>
+
+                  <div class="card-content-name">
+                    <h5 class="team-name">HATLAX TM.</h5>
+                    <span class="status">
+                      <div class="point"></div>
+                      ONLINE
+                    </span>
+                  </div>
+                </div>
+
+                <div class="card-content-bottom-container">
+                  <div class="card-content-prize">
+                    <h6 class="title">PRIZE</h6>
+                    <div class="prize-icon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        width="20"
+                        viewBox="0 0 640 640"
+                      >
+                        <path
+                          fill="#45f882"
+                          d="M208.3 64L432.3 64C458.8 64 480.4 85.8 479.4 112.2C479.2 117.5 479 122.8 478.7 128L528.3 128C554.4 128 577.4 149.6 575.4 177.8C567.9 281.5 514.9 338.5 457.4 368.3C441.6 376.5 425.5 382.6 410.2 387.1C390 415.7 369 430.8 352.3 438.9L352.3 512L416.3 512C434 512 448.3 526.3 448.3 544C448.3 561.7 434 576 416.3 576L224.3 576C206.6 576 192.3 561.7 192.3 544C192.3 526.3 206.6 512 224.3 512L288.3 512L288.3 438.9C272.3 431.2 252.4 416.9 233 390.6C214.6 385.8 194.6 378.5 175.1 367.5C121 337.2 72.2 280.1 65.2 177.6C63.3 149.5 86.2 127.9 112.3 127.9L161.9 127.9C161.6 122.7 161.4 117.5 161.2 112.1C160.2 85.6 181.8 63.9 208.3 63.9zM165.5 176L113.1 176C119.3 260.7 158.2 303.1 198.3 325.6C183.9 288.3 172 239.6 165.5 176zM444 320.8C484.5 297 521.1 254.7 527.3 176L475 176C468.8 236.9 457.6 284.2 444 320.8z"
+                        ></path>
+                      </svg>
+                      <span> $85000 </span>
+                    </div>
+                  </div>
+
+                  <div class="card-content-time">
+                    <h6 class="title">TIME</h6>
+                    <div class="time-container">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        width="20"
+                        viewBox="0 0 640 640"
+                      >
+                        <path
+                          fill="#b5b7ba"
+                          d="M320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320C64 178.6 178.6 64 320 64zM296 184L296 320C296 328 300 335.5 306.7 340L402.7 404C413.7 411.4 428.6 408.4 436 397.3C443.4 386.2 440.4 371.4 429.3 364L344 307.2L344 184C344 170.7 333.3 160 320 160C306.7 160 296 170.7 296 184z"
+                        />
+                      </svg>
+                      <span class="time">12H : 10M</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="card-content-live">
+                  <a href="#" class="live-link">
+                    LIVE NOW
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="20"
+                      width="20"
+                      viewBox="0 0 640 640"
+                    >
+                      <path
+                        fill="#b5b7ba"
+                        d="M64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320zM252.3 211.1C244.7 215.3 240 223.4 240 232L240 408C240 416.7 244.7 424.7 252.3 428.9C259.9 433.1 269.1 433 276.6 428.4L420.6 340.4C427.7 336 432.1 328.3 432.1 319.9C432.1 311.5 427.7 303.8 420.6 299.4L276.6 211.4C269.2 206.9 259.9 206.7 252.3 210.9z"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <svg
+                class="background-svg"
+                xmlns="http://www.w3.org/2000/svg"
+                x="0px"
+                y="0px"
+                preserveAspectRatio="none"
+                viewBox="0 0 1116.562 163.37"
+              >
+                <path
+                  fill="#19222b"
+                  stroke="#4c4c4c"
+                  stroke-width="0.25px"
+                  class="background-path"
+                  d="M708,1784l28-27s4.11-5.76,18-6,702-1,702-1a37.989,37.989,0,0,1,16,9c7.47,7.08,37,33,37,33s9.02,9.47,9,18,0,42,0,42-0.19,9.43-11,19-32,30-32,30-5.53,11.76-21,12-985,0-985,0a42.511,42.511,0,0,1-26-13c-11.433-12.14-34-32-34-32s-6.29-5.01-7-17,0-43,0-43-1-5.42,12-18,34-32,34-32,10.4-8.28,19-8,76,0,76,0a44.661,44.661,0,0,1,21,11c9.268,8.95,22,22,22,22Z"
+                  transform="translate(-401.563 -1749.875)"
+                ></path>
+              </svg>
+              <div class="card-content">
+                <div class="card-content-top-container">
+                  <div class="card-content-image">
+                    <figure class="image-container">
+                      <img
+                        src="./assets/images/tournament_thumb03.png"
+                        alt="tournament-thumb"
+                        class="img"
+                      />
+                    </figure>
+                  </div>
+
+                  <div class="card-content-name">
+                    <h5 class="team-name">SPARTAN IV</h5>
+                    <span class="status">
+                      <div class="point"></div>
+                      ONLINE
+                    </span>
+                  </div>
+                </div>
+
+                <div class="card-content-bottom-container">
+                  <div class="card-content-prize">
+                    <h6 class="title">PRIZE</h6>
+                    <div class="prize-icon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        width="20"
+                        viewBox="0 0 640 640"
+                      >
+                        <path
+                          fill="#45f882"
+                          d="M208.3 64L432.3 64C458.8 64 480.4 85.8 479.4 112.2C479.2 117.5 479 122.8 478.7 128L528.3 128C554.4 128 577.4 149.6 575.4 177.8C567.9 281.5 514.9 338.5 457.4 368.3C441.6 376.5 425.5 382.6 410.2 387.1C390 415.7 369 430.8 352.3 438.9L352.3 512L416.3 512C434 512 448.3 526.3 448.3 544C448.3 561.7 434 576 416.3 576L224.3 576C206.6 576 192.3 561.7 192.3 544C192.3 526.3 206.6 512 224.3 512L288.3 512L288.3 438.9C272.3 431.2 252.4 416.9 233 390.6C214.6 385.8 194.6 378.5 175.1 367.5C121 337.2 72.2 280.1 65.2 177.6C63.3 149.5 86.2 127.9 112.3 127.9L161.9 127.9C161.6 122.7 161.4 117.5 161.2 112.1C160.2 85.6 181.8 63.9 208.3 63.9zM165.5 176L113.1 176C119.3 260.7 158.2 303.1 198.3 325.6C183.9 288.3 172 239.6 165.5 176zM444 320.8C484.5 297 521.1 254.7 527.3 176L475 176C468.8 236.9 457.6 284.2 444 320.8z"
+                        ></path>
+                      </svg>
+                      <span> $45000 </span>
+                    </div>
+                  </div>
+
+                  <div class="card-content-time">
+                    <h6 class="title">TIME</h6>
+                    <div class="time-container">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        width="20"
+                        viewBox="0 0 640 640"
+                      >
+                        <path
+                          fill="#b5b7ba"
+                          d="M320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320C64 178.6 178.6 64 320 64zM296 184L296 320C296 328 300 335.5 306.7 340L402.7 404C413.7 411.4 428.6 408.4 436 397.3C443.4 386.2 440.4 371.4 429.3 364L344 307.2L344 184C344 170.7 333.3 160 320 160C306.7 160 296 170.7 296 184z"
+                        />
+                      </svg>
+                      <span class="time">22H : 30M</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="card-content-live">
+                  <a href="#" class="live-link">
+                    LIVE NOW
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="20"
+                      width="20"
+                      viewBox="0 0 640 640"
+                    >
+                      <path
+                        fill="#b5b7ba"
+                        d="M64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320zM252.3 211.1C244.7 215.3 240 223.4 240 232L240 408C240 416.7 244.7 424.7 252.3 428.9C259.9 433.1 269.1 433 276.6 428.4L420.6 340.4C427.7 336 432.1 328.3 432.1 319.9C432.1 311.5 427.7 303.8 420.6 299.4L276.6 211.4C269.2 206.9 259.9 206.7 252.3 210.9z"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer-section">
+        <div class="footer-container">
+          <div class="footer-content">
+            <figure class="logo-container">
+              <a href="#" class="logo-link">
+                <img
+                  src="./assets/images/logo.png"
+                  alt="logo"
+                  class="logo-img"
+                />
+              </a>
+            </figure>
+            <div class="content-text">
+              <p class="description">
+                Lorem ipsum dolor sitamet consectur adipiscing Duis esollici
+                tudin augue euismod. Nulla ullam dolor sitamet consectetur
+              </p>
+            </div>
+            <div class="content-active-links">
+              <p class="description">
+                Active
+                <span class="text-green">With Us </span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                >
+                  <path
+                    fill="#45f882"
+                    d="M535.1 342.6C547.6 330.1 547.6 309.8 535.1 297.3L375.1 137.3C362.6 124.8 342.3 124.8 329.8 137.3C317.3 149.8 317.3 170.1 329.8 182.6L467.2 320L329.9 457.4C317.4 469.9 317.4 490.2 329.9 502.7C342.4 515.2 362.7 515.2 375.2 502.7L535.2 342.7zM183.1 502.6L343.1 342.6C355.6 330.1 355.6 309.8 343.1 297.3L183.1 137.3C170.6 124.8 150.3 124.8 137.8 137.3C125.3 149.8 125.3 170.1 137.8 182.6L275.2 320L137.9 457.4C125.4 469.9 125.4 490.2 137.9 502.7C150.4 515.2 170.7 515.2 183.2 502.7z"
+                  />
+                </svg>
+              </p>
+            </div>
+            <div class="content-social-media-links">
+              <a href="#" class="link">
+                <img
+                  width="30px"
+                  height="30px"
+                  src="./assets/images/social_icon01.png"
+                  alt="social-icon"
+                />
+              </a>
+              <a href="#" class="link">
+                <img
+                  width="30px"
+                  height="30px"
+                  src="./assets/images/social_icon02.png"
+                  alt="social-icon"
+                />
+              </a>
+              <a href="#" class="link">
+                <img
+                  width="30px"
+                  height="30px"
+                  src="./assets/images/social_icon03.png"
+                  alt="social-icon"
+                />
+              </a>
+              <a href="#" class="link">
+                <img
+                  width="30px"
+                  height="30px"
+                  src="./assets/images/social_icon04.png"
+                  alt="social-icon"
+                />
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-quick-links">
+            <div class="header">
+              <h2 class="title">QUICK LINKS</h2>
+            </div>
+
+            <ul class="links-container">
+              <li class="link-item">
+                <a href="#" class="link">
+                  <span class="text">Gaming</span>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="#" class="link">
+                  <span class="text">Product</span>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="#" class="link">
+                  <span class="text">All NFTs</span>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="#" class="link">
+                  <span class="text">Social Network</span>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="#" class="link">
+                  <span class="text">Domain Names</span>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="#" class="link">
+                  <span class="text">Collectibles</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-supports">
+            <div class="header">
+              <h2 class="title">SUPPORTS</h2>
+            </div>
+            <ul class="links-container">
+              <li class="link-item">
+                <a href="#" class="link">
+                  <span class="text">Setting & Privacy</span>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="#" class="link">
+                  <span class="text">Help & Support</span>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="#" class="link">
+                  <span class="text">Live Auctions</span>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="#" class="link">
+                  <span class="text">Item Details</span>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="#" class="link">
+                  <span class="text">24/7 Supports</span>
+                </a>
+              </li>
+              <li class="link-item">
+                <a href="#" class="link">
+                  <span class="text">Our News</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-newsletter">
+            <div class="header">
+              <h2 class="title">NEWSLETTER</h2>
+            </div>
+            <div class="newsletter-description">
+              <p class="description">
+                Subscribe our newsletter to get our latest update &
+                newsconsectetur
+              </p>
+            </div>
+            <div class="form-container">
+              <form class="form" action="#">
+                <input
+                  type="email"
+                  placeholder="Get News & Updates"
+                  class="form-input"
+                />
+                <button class="form-btn">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="28"
+                    width="28"
+                    viewBox="0 0 640 640"
+                    style="transform: rotate(45deg)"
+                  >
+                    <path
+                      fill="#1f2935"
+                      d="M568.4 37.7C578.2 34.2 589 36.7 596.4 44C603.8 51.3 606.2 62.2 602.7 72L424.7 568.9C419.7 582.8 406.6 592 391.9 592C377.7 592 364.9 583.4 359.6 570.3L295.4 412.3C290.9 401.3 292.9 388.7 300.6 379.7L395.1 267.3C400.2 261.2 399.8 252.3 394.2 246.7C388.6 241.1 379.6 240.7 373.6 245.8L261.2 340.1C252.1 347.7 239.6 349.7 228.6 345.3L70.1 280.8C57 275.5 48.4 262.7 48.4 248.5C48.4 233.8 57.6 220.7 71.5 215.7L568.4 37.7z"
+                    />
+                  </svg>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-copyright">
+          <div class="footer-copyright-container">
+            <div class="copyright-left">
+              <h6 class="title">
+                Copyright © 2025 - All Rights Reserved By
+                <span class="text-green">MYKD</span>
+              </h6>
+            </div>
+
+            <div class="copyright-payment">
+              <figure class="image-container">
+                <img
+                  src="./assets/images/payment_card.png"
+                  alt="payment-card"
+                  class="img"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

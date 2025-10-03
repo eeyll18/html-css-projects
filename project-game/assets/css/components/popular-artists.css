@@ -1,0 +1,221 @@
+.popular-artists-section {
+  padding: 90px 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+
+  position: relative;
+}
+
+.popular-artists-section::before {
+  content: "";
+  position: absolute;
+  width: 145px;
+  height: 250px;
+  /* border-radius: 50%; */
+  background-color: #131e3a;
+
+  top: -90px;
+  left: -100px;
+
+  filter: blur(150px);
+
+  z-index: -1;
+}
+
+.popular-artists-section .section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.popular-artists-section .section-header .title {
+  color: #fffffd;
+  font-size: 48px;
+  line-height: 120%;
+  font-weight: 600;
+  max-width: 320px;
+}
+
+.popular-artists-section .section-header .title .num {
+  color: var(--primary-yellow);
+}
+
+.popular-artists-section .section-header .see-btn {
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  background-color: var(--primary-yellow);
+  padding: 16px 40px;
+  border-radius: 8px;
+
+  transition: all 0.2s ease-in-out;
+}
+
+.popular-artists-section .section-header .see-btn:hover {
+  background-color: transparent;
+}
+
+.artists-grid {
+  display: flex;
+  gap: 30px;
+  align-items: stretch;
+}
+
+.artist-card,
+.artist-card .image-container {
+  height: 100%;
+}
+
+.artists-grid .img {
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.artists-grid .artists-left {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+}
+
+.artists-grid .artists-right {
+  flex: 1;
+  display: flex;
+}
+
+.artists-grid .artists-left .left-top {
+  flex: 1;
+  display: flex;
+  gap: 30px;
+}
+
+.artists-grid .artists-left .left-bottom {
+  flex: 1;
+  display: flex;
+  gap: 30px;
+}
+
+.artists-grid .artists-left .left-top .artist-card:first-child {
+  flex: 3;
+}
+
+.artists-grid .artists-left .left-top .artist-card:last-child {
+  flex: 5;
+}
+
+.artists-grid .artists-left .left-bottom .artist-card {
+  flex: 1;
+}
+
+.artist-card {
+  position: relative;
+}
+
+.artist-card.card-overlay:after {
+  position: absolute;
+  content: "";
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: linear-gradient(
+    2.23deg,
+    rgba(19, 30, 58, 0.92) 16.36%,
+    rgba(19, 30, 58, 0) 52.73%
+  );
+  border-radius: 16px;
+}
+
+.card-info {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-family: "Inter", sans-serif;
+  color: #fffffd;
+
+  z-index: 1000;
+}
+
+.card-info .card-info-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.card-info .card-info-header .label {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.card-info .card-info-header .name {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .popular-artists-section .section-header {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .popular-artists-section .section-header .title {
+    font-size: 36px;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .artists-grid {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 900px) {
+  .artists-grid .artists-left .left-top,
+  .artists-grid .artists-left .left-bottom {
+    flex-direction: column;
+  }
+
+  /* .artist-card.card-overlay:after{
+    top: 0;
+  } */
+
+  .artists-grid .img {
+    width: 100%;
+  }
+
+  .artists-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .popular-artists-section {
+    padding: 90px 30px;
+  }
+
+  .artists-grid .artists-left {
+    padding: 0 30px;
+  }
+
+  .artist-card{
+    width: 100%;
+    aspect-ratio: 4 / 3;
+  }
+}

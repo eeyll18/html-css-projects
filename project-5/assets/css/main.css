@@ -1,0 +1,17 @@
+@import "./base.css";
+@import "./layout/header.css";
+@import "./layout/section.css";
+@import "./layout/grid.css";
+@import "./components/card.css";
+
+
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+
+
+

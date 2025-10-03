@@ -1,0 +1,985 @@
+@use "../abstracts" as *;
+
+.header-container {
+  .hero-section {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    @include flex-between;
+
+    @media (max-width: $breakpoint-xl) {
+      max-width: 960px;
+    }
+
+    @media (max-width: $breakpoint-lg) {
+      justify-content: center;
+      align-items: center;
+      padding-top: 100px;
+    }
+
+    .hero-content {
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+      .title {
+        font-size: 60px;
+        font-weight: 800;
+        letter-spacing: 3px;
+        line-height: 1;
+
+        @media (max-width: $breakpoint-xl) {
+          font-size: 50px;
+        }
+
+        @media (max-width: $breakpoint-md) {
+          font-size: 43px;
+        }
+      }
+
+      .hero-nav-menu {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .menu-title .menu-link {
+          color: $primary-green;
+          font-size: 14px;
+          font-weight: 800;
+          letter-spacing: 2px;
+        }
+
+        .page-name {
+          font-size: 14px;
+          letter-spacing: 2px;
+          font-weight: 800;
+        }
+      }
+    }
+
+    .hero-image {
+      .image-container {
+        .image {
+          max-height: 412px;
+          max-width: 402px;
+          transition: transform 0.6s ease-in-out;
+
+          @media (max-width: 1500px) {
+            max-height: 320px;
+            max-width: 310px;
+          }
+
+          @media (max-width: $breakpoint-xl) {
+            max-height: 260px;
+            max-width: 255px;
+          }
+
+          @media (max-width: $breakpoint-lg) {
+            display: none;
+          }
+
+          &:hover {
+            animation: horizontal-shaking 0.3s ease-in-out;
+          }
+        }
+      }
+    }
+  }
+}
+
+@keyframes horizontal-shaking {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(5px);
+  }
+  50% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.main-container {
+  .our-tournaments-section {
+    background-color: $primary-bg-color;
+
+    .section-content {
+      width: 100%;
+      max-width: 1100px;
+      margin: auto;
+      padding-top: 120px;
+      padding-bottom: 120px;
+      color: #fff;
+
+      display: flex;
+      flex-direction: column;
+      gap: 60px;
+
+      .section-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 10px;
+
+        @media (max-width: 768px) {
+          padding: 0 15px;
+        }
+
+        .header-title {
+          color: $primary-green;
+          line-height: 1;
+          font-weight: 600;
+          font-size: 14px;
+
+          position: relative;
+          display: inline-block;
+          //   overflow: hidden;
+
+          span {
+            display: inline-block;
+            opacity: 0;
+            transform: translateX(-20px);
+            animation: fadeInLeft 0.5s forwards;
+          }
+
+          @for $i from 1 through 20 {
+            span:nth-child(#{$i}) {
+              animation-delay: $i * 0.08s;
+            }
+          }
+
+          &::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 0;
+            transform: translateY(-50%);
+            width: 80px;
+            height: 10px;
+
+            background: linear-gradient(
+              to bottom,
+              transparent 0%,
+              rgba($primary-green, 0.8) 50%,
+              transparent 100%
+            );
+            filter: blur(20px);
+            animation: moveGlow 2s ease forwards;
+          }
+        }
+
+        .section-title {
+          font-size: 45px;
+          font-weight: 800;
+          letter-spacing: 1px;
+
+          @media (max-width: 768px) {
+            font-size: 35px;
+            line-height: 1.1;
+          }
+
+          &::after {
+            content: "";
+            display: block;
+            clip-path: polygon(
+              0% 0%,
+              100% 0%,
+              93.846% 100%,
+              6.154% 100%,
+              0% 0%
+            );
+            width: 65px;
+            height: 5px;
+            background-color: $primary-green;
+            margin: 20px auto 0;
+          }
+        }
+      }
+
+      .section-cards {
+        display: flex;
+        gap: 25px;
+
+        @media (max-width: 1024px) {
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+
+        @media (max-width: 768px) {
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+        }
+
+        .card {
+          position: relative;
+          width: 350px;
+          height: 500px;
+          transition: all 0.4s ease-out;
+
+          @media (max-width: 768px) {
+            // width: 100%;
+            padding: 0 15px;
+          }
+
+          &:hover {
+            transform: translateY(-15px);
+          }
+
+          .main-bg {
+            width: 100%;
+            height: 100%;
+            display: block;
+          }
+
+          .price-bg {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 166px;
+            height: 56px;
+            color: $primary-green;
+
+            @media (max-width: 768px) {
+              left: 15px;
+              top: 2px;
+            }
+          }
+
+          .card-price {
+            position: absolute;
+            top: 0;
+            left: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            padding: 17px;
+            color: $footer-bg-color-primary;
+            font-weight: 800;
+            font-size: 20px;
+            z-index: 2;
+
+            @media (max-width: 768px) {
+              padding-left: 30px;
+            }
+          }
+
+          .card-countdown {
+            position: absolute;
+            top: 0;
+            right: 0;
+            display: flex;
+            justify-content: flex-end;
+            gap: 15px;
+            text-align: center;
+            padding-top: 20px;
+            padding-right: 20px;
+
+            @media (max-width: 768px) {
+              right: 10px;
+            }
+
+            .count {
+              line-height: 1;
+              display: flex;
+              flex-direction: column;
+              gap: 8px;
+              position: relative;
+
+              .time {
+                font-size: 14px;
+                font-weight: 600;
+              }
+
+              .name {
+                font-size: 13px;
+                line-height: 1;
+                font-weight: 600;
+                color: #888;
+              }
+            }
+
+            .day-count,
+            .hour-count,
+            .min-count {
+              &::after {
+                content: ":";
+                position: absolute;
+                top: 0;
+                right: -10px;
+                color: #888;
+                font-size: 14px;
+              }
+            }
+          }
+
+          .card-content {
+            position: absolute;
+            top: 100px;
+            left: 20px;
+            right: 20px;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            // gap: 40px;
+
+            @media (max-width: 768px) {
+              padding: 0 25px;
+            }
+
+            .card-caption {
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              text-align: center;
+              position: relative;
+              margin: 0 0 28px;
+
+              &::before {
+                content: "";
+                position: absolute;
+                left: 50%;
+                top: 20%;
+                transform: translateX(-50%);
+                background: radial-gradient(
+                  circle,
+                  $primary-green 0%,
+                  transparent 100%
+                );
+                width: 90px;
+                height: 90px;
+                filter: blur(50px);
+                transition: all 0.3s ease-out;
+              }
+
+              .title-sm {
+                font-size: 16px;
+                line-height: 1;
+                font-weight: 800;
+                letter-spacing: 1;
+                margin: 0 0 5px;
+              }
+
+              .title-lg {
+                font-size: 30px;
+                font-weight: 800;
+                color: $primary-green;
+                letter-spacing: 1;
+              }
+            }
+
+            .card-caption.lucky-card {
+              position: relative;
+
+              &::before {
+                content: "";
+                position: absolute;
+                left: 50%;
+                top: 20%;
+                transform: translateX(-50%);
+                background: radial-gradient(
+                  circle,
+                  $primary-orange 0%,
+                  transparent 100%
+                );
+                width: 90px;
+                height: 90px;
+                filter: blur(50px);
+                transition: all 0.3s ease-out;
+              }
+            }
+
+            .card-prize-place {
+              background-color: $primary-bg-color;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              gap: 13px;
+              padding: 28px 20px;
+              border: 1px solid #1e2933;
+              border-radius: 10px;
+              z-index: 3;
+              color: #adb0bc;
+              font-weight: 700;
+              font-size: 18px;
+              letter-spacing: 1px;
+              margin: 0 0 40px;
+            }
+
+            .card-list {
+              display: flex;
+              flex-direction: column;
+
+              .card-list-item {
+                margin: 0 0 20px;
+
+                .list-item {
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+
+                  .list-item-left {
+                    display: flex;
+                    align-items: center;
+                    gap: 20px;
+
+                    @media (max-width: 768px) {
+                      gap: 10px;
+                    }
+
+                    .image-container {
+                      .img {
+                        width: 40px;
+                        height: 40px;
+                        border-radius: 6px;
+                      }
+                    }
+
+                    .item-name {
+                      color: #adb0bc;
+                      letter-spacing: 1px;
+                      font-size: 14px;
+                      transition: all 0.3s ease-out;
+
+                      &:hover {
+                        color: #fff;
+                      }
+                    }
+                  }
+
+                  .list-item-right {
+                    display: flex;
+                    align-items: center;
+                    gap: 7px;
+
+                    .price {
+                      color: $primary-green;
+                      font-weight: 600;
+                      letter-spacing: 1px;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .active-tournament-section {
+    background: url("../images/tournament_bg.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    .section-container {
+      width: 100%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 120px 0;
+
+      display: flex;
+      flex-direction: column;
+      gap: 60px;
+
+      @media (max-width: $breakpoint-xl) {
+        padding: 120px 20px;
+      }
+
+      .section-header {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+
+        @media (max-width: 1024px) {
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+          gap: 30px;
+        }
+
+        .title-left {
+          display: flex;
+          flex-direction: column;
+          gap: 7px;
+
+          .title-sm {
+            color: $primary-green;
+            line-height: 1;
+            font-weight: 600;
+            font-size: 14px;
+
+            position: relative;
+            display: inline-block;
+            //   overflow: hidden;
+
+            span {
+              display: inline-block;
+              opacity: 0;
+              transform: translateX(-20px);
+              animation: fadeInLeft 0.5s forwards;
+            }
+
+            @for $i from 1 through 20 {
+              span:nth-child(#{$i}) {
+                animation-delay: $i * 0.08s;
+              }
+            }
+
+            &::before {
+              content: "";
+              position: absolute;
+              top: 50%;
+              left: 0;
+              transform: translateY(-50%);
+              width: 80px;
+              height: 10px;
+
+              background: linear-gradient(
+                to bottom,
+                transparent 0%,
+                rgba($primary-green, 0.8) 50%,
+                transparent 100%
+              );
+              filter: blur(20px);
+              animation: moveGlow 2s ease forwards;
+            }
+          }
+
+          .title-lg {
+            font-size: 45px;
+            color: #fff;
+            font-weight: 800;
+            letter-spacing: 1px;
+
+            @media (max-width: $breakpoint-md) {
+              font-size: 35px;
+              line-height: 1.1;
+            }
+          }
+        }
+
+        .header-btn {
+          border-bottom: 1px solid $primary-green;
+          padding-bottom: 5px;
+          .btn {
+            cursor: pointer;
+            background: none;
+            border: none;
+            color: #adb0bc;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s ease-out;
+
+            &:hover {
+              color: $primary-green;
+            }
+          }
+        }
+      }
+
+      .section-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+
+        @media (max-width: $breakpoint-lg) {
+          flex-direction: row;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 30px;
+        }
+
+        .card {
+          position: relative;
+          max-width: 100%;
+          z-index: 1;
+          transition: all 0.3s ease-out;
+
+          opacity: 0;
+          animation: slideDownFadeIn 1s ease-out forwards;
+
+          &:nth-child(1) {
+            animation-delay: 0.2s;
+          }
+          &:nth-child(2) {
+            animation-delay: 0.4s;
+          }
+          &:nth-child(3) {
+            animation-delay: 0.6s;
+          }
+
+          @media (max-width: $breakpoint-lg) {
+            background-color: #19222b;
+            padding: 30px 15px;
+            border-radius: 10px;
+            border: 1px solid #212d38;
+          }
+
+          &:hover {
+            &::before {
+              background-color: $primary-orange;
+            }
+
+            .card-content-name {
+              .status {
+                color: $primary-orange !important;
+
+                .point {
+                  background-color: $primary-orange !important;
+                }
+              }
+            }
+
+            .card-content-prize {
+              .prize-icon {
+                color: $primary-orange !important;
+                svg path {
+                  fill: $primary-orange !important;
+                }
+              }
+            }
+
+            .live-link {
+              color: #fff !important;
+              svg path {
+                fill: orange !important;
+              }
+            }
+          }
+
+          &::before {
+            content: "";
+            position: absolute;
+            left: 13%;
+            top: 19px;
+            width: 200px;
+            height: 60px;
+            background-color: $primary-green;
+            z-index: -1;
+            transition: all 0.3s ease-out;
+
+            @media (max-width: $breakpoint-lg) {
+              display: none;
+            }
+          }
+
+          .background-svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+
+            @media (max-width: $breakpoint-lg) {
+              display: none;
+            }
+          }
+
+          .card-content {
+            position: absolute;
+            left: 60px;
+            right: 50px;
+            top: 35px;
+            z-index: 2;
+
+            display: flex;
+            align-items: center;
+
+            @media (max-width: $breakpoint-lg) {
+              position: relative;
+              left: 0;
+              right: 0;
+              top: 0;
+              flex-direction: column;
+              gap: 40px 0;
+              align-items: center;
+              justify-content: center;
+            }
+
+            .card-content-top-container {
+              display: flex;
+              align-items: center;
+
+              @media (max-width: $breakpoint-lg) {
+                gap: 100px;
+              }
+            }
+
+            .card-content-bottom-container {
+              display: flex;
+              align-items: center;
+            }
+
+            .card-content-image {
+              width: 150px;
+
+              @media (max-width: $breakpoint-xl) {
+                width: 115px;
+              }
+
+              @media (max-width: $breakpoint-lg) {
+                width: 50%;
+              }
+
+              .img {
+                max-width: 89px;
+                max-height: 91px;
+
+                @media (max-width: $breakpoint-xl) {
+                  max-width: 80px;
+                  max-height: 75px;
+                }
+              }
+            }
+
+            .card-content-name {
+              display: flex;
+              flex-direction: column;
+              gap: 7px;
+              padding-left: 35px;
+              width: 205px;
+              position: relative;
+
+              @media (max-width: $breakpoint-lg) {
+                width: 50%;
+                padding-left: 20px;
+                // text-align: right;
+              }
+
+              &::before {
+                content: "";
+                position: absolute;
+                left: 1px;
+                top: 50%;
+                transform: translateY(-50%);
+                height: 53px;
+                width: 1px;
+                background: radial-gradient(circle, #fff 0%, transparent 100%);
+                opacity: 0.18;
+                z-index: 1;
+              }
+
+              &::after {
+                content: "";
+                position: absolute;
+                left: 0;
+                top: 50%;
+                transform: translateY(-50%);
+                height: 60px;
+                width: 3px;
+                background: #121920;
+              }
+
+              .team-name {
+                font-size: 18px;
+                color: #fff;
+                text-wrap: nowrap;
+              }
+
+              .status {
+                display: flex;
+                align-items: center;
+                gap: 5px;
+                color: $primary-green;
+                font-size: 13px;
+                letter-spacing: 1px;
+                line-height: 1;
+                font-weight: 700;
+                transition: all 0.3s ease-out;
+
+                .point {
+                  width: 8px;
+                  height: 8px;
+                  border-radius: 50%;
+                  background-color: $primary-green;
+                  transition: all 0.3s ease-out;
+                }
+              }
+            }
+
+            .card-content-prize {
+              display: flex;
+              flex-direction: column;
+              gap: 7px;
+              width: 216px;
+              padding-left: 55px;
+              position: relative;
+
+              @media (max-width: $breakpoint-xl) {
+                width: 180px;
+                padding-left: 40px;
+              }
+
+              &::before {
+                content: "";
+                position: absolute;
+                left: 1px;
+                top: 50%;
+                transform: translateY(-50%);
+                height: 53px;
+                width: 1px;
+                background: radial-gradient(circle, #fff 0%, transparent 100%);
+                opacity: 0.18;
+                z-index: 1;
+
+                @media (max-width: $breakpoint-lg) {
+                  display: none;
+                }
+              }
+
+              .title {
+                font-size: 15px;
+                color: #adb0bc;
+                letter-spacing: 1px;
+                margin: 0 0 3px;
+              }
+
+              .prize-icon {
+                display: flex;
+                align-items: center;
+                gap: 7px;
+                color: $primary-green;
+                font-size: 17px;
+                font-weight: 600;
+                letter-spacing: 1px;
+
+                svg path {
+                  transition: all 0.3s ease-out;
+                }
+
+                span {
+                  transition: all 0.3s ease-out;
+                }
+              }
+            }
+
+            .card-content-time {
+              display: flex;
+              flex-direction: column;
+              gap: 7px;
+              width: 216px;
+              padding-left: 55px;
+              position: relative;
+
+              @media (max-width: $breakpoint-xl) {
+                width: 180px;
+                padding-left: 40px;
+              }
+
+              @media (max-width: $breakpoint-lg) {
+                // text-align: right;
+              }
+
+              &::before {
+                content: "";
+                position: absolute;
+                left: 1px;
+                top: 50%;
+                transform: translateY(-50%);
+                height: 53px;
+                width: 1px;
+                background: radial-gradient(circle, #fff 0%, transparent 100%);
+                opacity: 0.18;
+                z-index: 1;
+              }
+
+              .title {
+                font-size: 15px;
+                color: #adb0bc;
+                letter-spacing: 1px;
+                margin: 0 0 3px;
+              }
+
+              .time-container {
+                display: flex;
+                gap: 7px;
+                align-items: center;
+
+                .time {
+                  color: #adb0bc;
+                  font-size: 17px;
+                  font-weight: 600;
+                  letter-spacing: 1px;
+
+                  @media (max-width: $breakpoint-lg) {
+                  }
+                }
+              }
+            }
+
+            .card-content-live {
+              margin-left: auto;
+
+              @media (max-width: $breakpoint-lg) {
+                margin-left: 0;
+              }
+
+              .live-link {
+                display: inline-block;
+                background-color: #0c1217;
+                padding: 12px 45px;
+                font-size: 13px;
+                font-weight: 700;
+                color: #adb0bc;
+                border-radius: 6px;
+                display: flex;
+                align-items: center;
+                gap: 5px;
+                letter-spacing: 1px;
+                transition: all 0.3s ease-out;
+
+                @media (max-width: $breakpoint-xl) {
+                  padding: 12px 22px;
+                }
+
+                svg path {
+                  transition: all 0.3s ease-out;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@keyframes fadeInLeft {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes moveGlow {
+  0% {
+    transform: translate(-50px, -50%);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(200px, -50%);
+    opacity: 0;
+  }
+}
+
+@keyframes slideDownFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

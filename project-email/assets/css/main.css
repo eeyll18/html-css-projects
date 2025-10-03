@@ -1,0 +1,38 @@
+@import "./variables.css";
+@import "./components/sidebar.css";
+@import "./components/mail-list.css";
+@import "./components/mail-detail.css";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-color-light);
+  font-family: sans-serif;
+  /* height: 100%;
+  overflow: hidden; */
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* html, body {
+  height: 100%;
+  overflow: hidden;
+} */
+
+.email-container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+

@@ -1,0 +1,111 @@
+.trust-section-container {
+  width: 100%;
+  max-width: 1300px;
+  margin: auto;
+  margin-top: 100px;
+  margin-bottom: 150px;
+}
+
+.section-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.trust-section-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.trust-section-header .title {
+  font-size: var(--heading-02-font-size);
+  color: var(--primary-03);
+  font-weight: var(--heading-02-font-weight);
+  line-height: var(--heading-05-line-height);
+}
+
+.trust-section-header .description {
+  font-size: var(--heading-04-font-size);
+  color: var(--secondary-01);
+  font-weight: var(--heading-06-font-weight);
+  line-height: var(--heading-04-line-height);
+
+  max-width: 600px;
+}
+
+/*  */
+.logo-grid {
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);  /*4 ve 5*/
+}
+
+.logo-grid-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+    border-right: 1px solid #C5C5C5;
+    border-bottom: 1px solid #C5C5C5;
+}
+
+.logo-grid-item:nth-child(-n+4) {
+    grid-column:span 5;
+}
+
+.logo-grid-item:nth-child(n+5):nth-child(-n+9) {
+    grid-column: span 4;
+}
+
+.logo-grid-item:nth-child(n+10) {
+    grid-column: span 5;
+}
+
+
+.logo-grid-item:nth-child(4),   /* ilk sıra sonu */
+.logo-grid-item:nth-child(9),  
+.logo-grid-item:nth-child(13) { 
+    border-right: none;
+}
+
+.logo-grid-item:nth-child(n+10) {
+    border-bottom: none;
+}
+
+@media (max-width: 992px) {
+    .logo-grid {
+        grid-template-columns: repeat(3, 1fr);
+        justify-items: center;
+        padding: 20px;
+    }
+    
+    .logo-grid-item {
+        border: none;
+        grid-column: auto !important;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .trust-section-header .title{
+        font-size: var(--heading-03-font-size);
+    }
+
+    .trust-section-header{
+        padding: 0 1rem;
+    }
+
+    .trust-section-header .description{
+        font-size: var(--heading-05-font-size);
+    }
+
+    .logo-grid {
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: center;
+        padding-left: 2rem;
+    }
+
+}
+

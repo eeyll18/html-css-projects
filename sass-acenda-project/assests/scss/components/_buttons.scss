@@ -1,0 +1,30 @@
+@use "../abstracts" as *;
+
+
+%see-btn-base {
+  @include flex-center;
+  .btn {
+    background: none;
+    border: none;
+    border: 1px solid transparent;
+    border-radius: 40px;
+    @include flex-center(row, 8px);
+
+    padding: 14px 39px 14px 47px;
+
+    font-size: 16px;
+    @extend %section-title-primary;
+    line-height: 100%;
+
+    background: linear-gradient(#fff, #fff) padding-box,
+      linear-gradient(90deg, #d8d8d8, #d8d8d8, #fff) border-box;
+    background-size: 200% 200%;
+    transition: background-position 0.5s ease;
+  }
+}
+
+%see-btn-hover {
+  .btn:hover {
+    animation: border-move 2s linear infinite;
+  }
+}

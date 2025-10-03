@@ -1,0 +1,60 @@
+:root {
+  --primary-01: #49deff;
+  --primary-02: #4fffdf;
+  --primary-03: #303030;
+  --secondary-01: #4e4e4e;
+  --secondary-02: #dedede;
+  --secondary-03: #f4f4f4;
+  --secondary-04: #f9f9f9;
+
+  --display-text-font-family: "Jost", sans-serif;
+  --display-text-font-weight: 700;
+  --display-text-font-size: 50px;
+  --display-text-line-height: 133%;
+  --display-text-letter-spacing: 0;
+  --display-text-transform: none;
+
+  /* Heading 01 */
+  --heading-01-font-family: "Jost", sans-serif;
+  --heading-01-font-weight: 600;
+  --heading-01-font-size: 40px;
+  --heading-01-line-height: 133%;
+  --heading-01-letter-spacing: 0;
+
+  /* Heading 02 */
+  --heading-02-font-family: "Jost", sans-serif;
+  --heading-02-font-weight: 600;
+  --heading-02-font-size: 30px;
+  --heading-02-line-height: 133%;
+  --heading-02-letter-spacing: 0;
+
+  /* Heading 03 */
+  --heading-03-font-family: "Jost", sans-serif;
+  --heading-03-font-weight: 500;
+  --heading-03-font-size: 25px;
+  --heading-03-line-height: 100%;
+  --heading-03-letter-spacing: 0;
+
+  /* Heading 04 */
+  --heading-04-font-family: "Jost", sans-serif;
+  --heading-04-font-weight: 500;
+  --heading-04-font-size: 20px;
+  --heading-04-line-height: 160%;
+  --heading-04-letter-spacing: 0;
+
+  /* Heading 05 */
+  --heading-05-font-family: "Jost", sans-serif;
+  --heading-05-font-weight: 500;
+  --heading-05-font-size: 15px;
+  --heading-05-line-height: 130%;
+  --heading-05-letter-spacing: 0;
+
+  /* Heading 06 */
+  --heading-06-font-family: "Jost", sans-serif;
+  --heading-06-font-weight: 400;
+  --heading-06-font-size: 10px;
+  --heading-06-line-height: 130%;
+  --heading-06-letter-spacing: 0;
+
+  --button-default-light: #eaeaea;
+}

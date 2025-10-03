@@ -1,0 +1,15 @@
+@use "../abstracts" as *;
+
+@mixin slider-dots($size, $color, $hover-color) {
+  cursor: pointer;
+  width: $size;
+  height: $size;
+  border-radius: 50%;
+  background-color: $color;
+  transition: all 0.2s;
+
+  &:hover {
+    background-color: $hover-color;
+    opacity: 1;
+  }
+}

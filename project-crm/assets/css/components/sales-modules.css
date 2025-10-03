@@ -1,0 +1,245 @@
+.sales-modules-container {
+  width: 100%;
+  max-width: 1250px;
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+
+  margin-bottom: 100px;
+}
+
+.sales-modules-container .sales-modules-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.sales-modules-container .sales-modules-header .title {
+  font-size: var(--heading-02-font-size);
+  font-weight: var(--heading-02-font-weight);
+  line-height: var(--heading-02-line-height);
+  color: var(--primary-03);
+}
+
+.sales-modules-container .sales-modules-header .description {
+  width: 100%;
+  max-width: 790px;
+
+  font-size: var(--heading-04-font-size);
+  font-weight: var(--heading-06-font-weight);
+  line-height: var(--heading-04-line-height);
+  color: var(--secondary-01);
+}
+
+.sales-modules-container .sales-modules {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 42px;
+
+  background-color: #f9f9f9;
+  /* border: 3px dashed #dbdbdb; */
+  /* border-radius: 30px; */
+
+  padding-top: 55px;
+  padding-left: 18px;
+  padding-right: 18px;
+  padding-bottom: 50px;
+
+  background-image: linear-gradient(to left, #dbdbdb 50%, transparent 50%),
+    linear-gradient(to left, #dbdbdb 50%, transparent 50%),
+    linear-gradient(to top, #dbdbdb 50%, transparent 50%),
+    linear-gradient(to top, #dbdbdb 50%, transparent 50%);
+  background-position: left top, left bottom, left top, right top;
+  background-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+  background-size: 19.5px 2px, 19.5px 2px, 2px 19.5px, 2px 19.5px;
+}
+
+.sales-modules-container .sales-modules .sales-module-item {
+  display: flex;
+  flex-direction: column;
+  gap: 33px;
+
+  min-width: 0;
+  flex: 1;
+}
+
+.sales-modules-container .sales-modules .sales-module-item .item-button .btn {
+  cursor: pointer;
+  padding: 14px 40px;
+  background: none;
+  border: none;
+  background-color: var(--primary-03);
+  color: #fff;
+  border-radius: 5px;
+
+  font-size: var(--heading-05-font-size);
+  font-weight: var(--heading-02-font-weight);
+  line-height: var(--heading-04-line-height);
+}
+
+.sales-modules-container .sales-modules .sales-module-item .item-content {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  flex: 1;
+}
+
+.sales-modules-container
+  .sales-modules
+  .sales-module-item
+  .item-content
+  .item-info {
+  display: flex;
+  gap: 23px;
+  align-items: center;
+}
+
+.sales-modules-container
+  .sales-modules
+  .sales-module-item
+  .item-content
+  .item-info
+  .item-info-header {
+  padding-bottom: 20px;
+  position: relative;
+  /* border-bottom: 1px solid #d9d9d9; */
+}
+
+.item-info-header::after {
+  content: "";
+
+  position: absolute;
+  bottom: 0;
+
+  height: 1px;
+  background-color: #d9d9d9;
+
+  width: 115%;
+  right: -5%;
+}
+
+.sales-modules-container
+  .sales-modules
+  .sales-module-item
+  .item-content
+  .item-info:last-child
+  .item-info-header::after {
+  display: none;
+}
+
+.sales-modules-container
+  .sales-modules
+  .sales-module-item
+  .item-content
+  .item-info
+  .item-info-header
+  .title {
+  font-size: var(--heading-03-font-size);
+  font-weight: var(--heading-03-font-weight);
+  color: var(--primary-03);
+}
+
+.sales-modules-container
+  .sales-modules
+  .sales-module-item
+  .item-content
+  .item-info
+  .item-info-header
+  .description {
+  color: var(--secondary-01);
+  font-size: 18px;
+  font-weight: var(--heading-06-font-weight);
+  line-height: var(--heading-04-line-height);
+
+  max-width: 250px;
+}
+
+@media (max-width: 1024px) {
+  .sales-modules-container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .sales-modules-container .sales-modules {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  /* yarım genişlik */
+  .sales-modules-container .sales-modules .sales-module-item {
+    flex-basis: calc(50% - 15px);
+  }
+
+  .sales-modules-container .sales-modules-header .title {
+    font-size: 30px;
+  }
+  .sales-modules-container .sales-modules-header .description {
+    font-size: 16px;
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sales-modules-container {
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+
+  .sales-modules-container .sales-modules-header .title {
+    font-size: 25px;
+    line-height: 1.2;
+  }
+  .sales-modules-container .sales-modules-header .description {
+    max-width: 100%;
+    font-size: 15px;
+  }
+
+  .sales-modules-container .sales-modules {
+    flex-direction: column;
+    padding: 30px 15px;
+    gap: 40px;
+  }
+
+  .sales-modules-container .sales-modules .sales-module-item {
+    /* tam genişlik */
+    flex-basis: auto;
+  }
+
+  .sales-modules-container
+    .sales-modules
+    .sales-module-item
+    .item-content
+    .item-info
+    .item-info-header
+    .title {
+    font-size: 20px;
+  }
+
+  .sales-modules-container
+    .sales-modules
+    .sales-module-item
+    .item-content
+    .item-info
+    .item-info-header
+    .description {
+    max-width: 100%;
+    font-size: 15px;
+  }
+
+  .sales-modules-container .sales-modules .sales-module-item .item-button .btn {
+    /* width: 100%; */
+    text-align: center;
+    padding: 10px 18px;
+  }
+
+  .item-info-header::after {
+    width: 100%;
+    left: 0;
+  }
+}

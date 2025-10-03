@@ -1,0 +1,8 @@
+@use "../abstracts/variables" as *;
+
+// typography
+%section-title-primary {
+  font-weight: 700;
+  line-height: 110%;
+  color: $primary-dark;
+}

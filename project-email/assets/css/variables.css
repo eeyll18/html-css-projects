@@ -1,0 +1,54 @@
+:root {
+  --bg-color: #fff;
+  --sidebar-bg: #f5f7fb;
+  --sidebar-header-title: #303030;
+  --sidebar-header-border: #c9c9c9;
+  --sidebar-active-link: #5d5fef;
+
+  --mail-list-title: #000;
+  --mail-list-gray: #d9d9d9;
+  --mail-list-detail: #888888;
+  --mail-list-gray-6: #888888;
+  --input-gray-1: #f9f9f9;
+
+  --mail-detail-gray-5: #aeaeae;
+  --mail-detail-border-5: #aeaeae;
+  --mail-detail-header-gray-2: #f0f0f0;
+  --download-link: #5d5fef;
+  --file-download-bg-color: #fff;
+  --file-download-icon-gray-2: #f0f0f0;
+  --textbox-border: #aeaeae;
+  --scrollbar-bg: #fff;
+  --scrollbar-scroll: #8d8d8d;
+  --icon-color: #303030;
+  --border-bottom: #888888;
+  --mail-list-item-active: #f9f9f9;
+}
+
+/* dark */
+/* :root {
+  --bg-color: #000;
+  --sidebar-bg: #0c0c0c;
+  --sidebar-header-border: #3d3d3d;
+  --sidebar-header-title: #fff;
+  --sidebar-active-link: #9495fc;
+
+  --mail-list-title: #fff;
+  --mail-list-detail: #aeaeae;
+  --mail-list-gray-6: #fff;
+  --mail-list-gray: #888888;
+  --input-gray-1: #0c0c0c;
+
+  --mail-detail-gray-5: #888888;
+  --mail-detail-header-gray-2: #131313;
+  --download-link: #8a8cff;
+  --file-download-bg-color: #131313;
+  --file-download-icon-gray-2: #000;
+  --textbox-border: #3d3d3d;
+  --scrollbar-bg: #000;
+  --scrollbar-scroll: #8d8d8d;
+  --icon-color: #888888;
+  --border-bottom: #b3b3b3;
+  --mail-list-item-active: #0C0C0C;
+
+} */
