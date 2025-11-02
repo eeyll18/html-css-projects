@@ -1,0 +1,8 @@
+@import url("../components/carousel/_product-carousel.css");
+@import url("../components/buttons/_button.css");
+
+@media (max-width:992px) {
+    .product-area .header .title{
+        font-size: 18px !important;
+    }
+}

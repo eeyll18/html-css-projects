@@ -1,0 +1,223 @@
+.footer-section {
+  background-color: #faf8ed;
+}
+
+.footer-section .our-service .service-item .item-icon {
+  cursor: pointer;
+  width: 100px;
+  height: 100px;
+  border-color: var(--vegist-orange) !important;
+  position: relative;
+  overflow: visible;
+}
+
+.footer-section .our-service .service-item .item-icon .icon-bg {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  background-color: var(--vegist-orange);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.footer-section .our-service .service-item:hover .icon-bg {
+  transform: skew(5deg, 5deg);
+}
+
+.footer-section .our-service .service-item .item-icon .icon-content {
+  position: relative;
+  z-index: 2;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-section .our-service .service-item .item-icon .icon-content svg {
+  width: 32px;
+  height: 32px;
+  fill: #fff;
+}
+
+.footer-section .our-service .service-item .item-icon::after {
+  content: "";
+  position: absolute;
+
+  background-color: var(--vegist-orange);
+  height: 2px;
+  width: 0;
+
+  top: 50%;
+  left: 100%; /*  tam sağ kenarından */
+  transform: translateY(-50%);
+  transform-origin: left; /*  efekt soldan başlar */
+  transition: width 0.3s ease;
+}
+
+.footer-section .our-service .service-item:hover .item-icon::after {
+  width: 1rem;
+}
+
+.footer-section .footer-info {
+  border-top: 1px solid #e8e8e8ee;
+}
+
+/* .footer-section .footer-info .footer-logo,
+.footer-section .footer-info .footer-address,
+.footer-section .footer-info .footer-contact {
+  width: 33.33%;
+} */
+
+.footer-section .footer-info .footer-contact .phone,
+.footer-section .footer-info .footer-contact .email {
+  transition: all 0.3s ease;
+}
+
+.footer-section .footer-info .footer-contact .phone:hover,
+.footer-section .footer-info .footer-contact .email:hover {
+  color: var(--vegist-orange);
+}
+
+.footer-section .footer-link-wrapper {
+  border-top: 1px solid #e8e8e8ee;
+}
+
+.footer-section .footer-link-wrapper .footer-links {
+  width: calc(25% - 30px);
+}
+
+.footer-section .footer-link-wrapper .footer-links .links .link-item {
+  border-bottom: 1px dashed #7b7b7bee;
+}
+
+.footer-section .footer-link-wrapper .footer-links .links .link-item .link {
+  transition: all 0.3s ease;
+}
+
+.footer-section
+  .footer-link-wrapper
+  .footer-links
+  .links
+  .link-item
+  .link:hover {
+  color: var(--vegist-orange);
+}
+
+.footer-section
+  .footer-link-wrapper
+  .footer-links
+  .links
+  .link-item:last-child {
+  border-bottom: none;
+}
+
+.copyright-section
+  .copyright-items
+  .social-icons
+  .social-icons-links
+  .link-item {
+  width: 30px;
+  height: 30px;
+}
+
+.copyright-section
+  .copyright-items
+  .social-icons
+  .social-icons-links
+  .link-item {
+  transition: all 0.3s ease;
+}
+
+.copyright-section
+  .copyright-items
+  .social-icons
+  .social-icons-links
+  .link-item:hover {
+  opacity: 0.4;
+}
+
+.footer-accordion .accordion-item {
+  border: none;
+  background-color: transparent;
+}
+
+.footer-accordion .accordion-button {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  padding: 10px 0;
+}
+
+.footer-accordion .accordion-button::after {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23f5ab1e'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+  background-size: 1rem;
+}
+
+.footer-accordion .accordion-body {
+  padding: 0 !important;
+}
+
+.accordion-button:not(.collapsed) {
+  color: var(--vegist-orange);
+}
+
+
+@media (max-width: 992px) {
+  .footer-section .our-service .service-item {
+    gap: 0 !important;
+  }
+  .footer-section .our-service .service-item .item-icon {
+    border: none !important;
+  }
+
+  .footer-section .our-service .service-item .item-icon .icon-bg {
+    width: 50px;
+    height: 50px;
+  }
+
+  .footer-section .our-service .service-item .item-icon .icon-content svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .footer-section .our-service .service-item:hover .item-icon::after {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-section .our-service .service-item {
+    gap: 1rem !important;
+  }
+  .footer-section .our-service .service-item:hover .item-icon::after {
+    display: block;
+  }
+
+  .footer-section .our-service .service-item .item-icon {
+    border: 2px solid var(--vegist-orange) !important;
+    width: 70px;
+    height: 70px;
+  }
+
+  .footer-section .footer-link-wrapper .footer-links {
+    width: 100% !important;
+  }
+}
+
+@media (min-width: 768px) {
+  /* desktop accordion içeriğini her zaman görünür */
+  .footer-accordion .accordion-collapse {
+    display: block !important;
+    height: auto !important;
+    visibility: visible !important;
+  }
+
+  .footer-accordion .accordion-button {
+    padding: 0;
+    pointer-events: none;
+  }
+
+  .footer-accordion .accordion-button::after {
+    display: none;
+  }
+}

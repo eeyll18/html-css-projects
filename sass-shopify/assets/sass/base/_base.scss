@@ -1,0 +1,30 @@
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+}
+
+// .main-container{
+//   animation: slideUpPage 1s ease forwards;
+// }
+
+
+@keyframes slideUpPage {
+  0% {
+    transform: translateY(5px); 
+    opacity: 0;                  
+  }
+  100% {
+    transform: translateY(0);    
+    opacity: 1;                  
+  }
+}

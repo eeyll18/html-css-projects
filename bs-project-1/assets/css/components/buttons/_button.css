@@ -1,0 +1,29 @@
+.btn-vegist {
+  font-size: 14px;
+  padding: 10px 30px;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.btn-vegist:hover {
+  background-color: transparent !important;
+  border: 2px solid var(--vegist-orange);
+  color: var(--vegist-orange);
+}
+
+.btn-border-dark {
+  border: 1px solid #333 !important;
+  color: #333 !important;
+  font-size: 14px;
+}
+
+.btn-border-transparent {
+  font-size: 14px;
+  color: #333 !important;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.btn-border-transparent:hover {
+  border: 1px solid #333;
+}

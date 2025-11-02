@@ -1,0 +1,130 @@
+.blog-section .blog-slider .slider::-webkit-scrollbar {
+  display: none;
+}
+
+.blog-section .blog-slider .slider .item {
+  border: 1px solid #eee;
+  border-top: none;
+  flex-shrink: 0;
+  flex-basis: 32.33%;
+  max-width: 32.33%;
+}
+
+@media (max-width: 1200px) {
+  .blog-section .blog-slider .slider .item {
+    flex-basis: 50%;
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  .blog-section .blog-slider .slider .item {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+}
+
+
+
+.blog-section
+  .blog-slider
+  .slider
+  .item
+  .blog-content
+  .blog-publish-date
+  .comment-count:hover {
+  color: var(--vegist-orange);
+}
+
+.blog-section
+  .blog-slider
+  .slider
+  .item
+  .blog-content
+  .blog-publish-date
+  .comment-count
+  svg
+  path {
+  transition: all 0.3s ease;
+}
+
+.blog-section
+  .blog-slider
+  .slider
+  .item
+  .blog-content
+  .blog-publish-date
+  .comment-count:hover
+  svg
+  path {
+  fill: var(--vegist-orange);
+}
+
+.blog-section .blog-slider .slider .item .blog-content .blog-title .title {
+  transition: all 0.3s ease;
+}
+
+.blog-section
+  .blog-slider
+  .slider
+  .item
+  .blog-content
+  .blog-title
+  .title:hover {
+  color: var(--vegist-orange);
+}
+
+
+
+.blog-section .blog-slider .slider .item .blog-content .btn-view {
+  transition: all 0.3s ease;
+}
+
+.blog-section .blog-slider .slider .item .blog-content .btn-view:hover {
+  color: var(--vegist-orange);
+}
+
+.blog-section
+  .blog-slider
+  .slider
+  .item
+  .blog-content
+  .btn-view
+  .btn-view-icon {
+  transition: transform 0.3s ease, fill 0.3s ease;
+}
+
+.blog-section
+  .blog-slider
+  .slider
+  .item
+  .blog-content
+  .btn-view:hover
+  .btn-view-icon {
+  transform: translateX(5px);
+}
+
+.blog-section
+  .blog-slider
+  .slider
+  .item
+  .blog-content
+  .btn-view:hover
+  .btn-view-icon
+  path {
+  fill: var(--vegist-orange);
+}
+
+.blog-section
+  .blog-slider
+  .slider
+  .item
+  .blog-num{
+    background-color: var(--vegist-orange);
+    width: 60px;
+    height: 60px;
+    border-radius: 0 5% 25% 25%;
+    left: 15px;
+    z-index: 10;
+    top: 0;
+  }

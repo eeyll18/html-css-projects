@@ -1,0 +1,40 @@
+.hero-section .carousel-inner {
+  height: 100%;
+}
+
+.hero-section .carousel-item {
+  height: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.hero-section .carousel-item:nth-child(1) {
+  background-image: url("../../../images/slider1.jpg");
+}
+
+.hero-section .carousel-item:nth-child(2) {
+  background-image: url("../../../images/slider2.jpg");
+}
+
+.hero-section .carousel-item:nth-child(3) {
+  background-image: url("../../../images/slider3.jpg");
+}
+
+.hero-section .carousel-indicators {
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.hero-section .carousel-indicators .carousel-btn {
+  width: 6px;
+  height: 6px;
+  opacity: 1;
+  border-radius: 50%;
+  background-color: var(--vegist-orange);
+}
+
+.hero-section .carousel-indicators .carousel-btn.active {
+  background-color: #333;
+}

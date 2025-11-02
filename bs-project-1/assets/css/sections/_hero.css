@@ -1,0 +1,131 @@
+@import url("../components/buttons/_button.css");
+@import url("../components/slider/_slider-controls.css");
+@import url("../components/carousel/_hero-carousel.css");
+
+.hero-section {
+  height: 80vh;
+}
+
+.carousel-item:nth-child(1) .heading-info {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+@media (max-width:768px) {
+  .carousel-item:nth-child(1) .heading-info{
+    left: 2%;
+  }
+}
+
+.carousel-item:nth-child(2) .heading-info {
+  position: absolute;
+  top: 50%;
+  right: 10%;
+  text-align: right;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.carousel-item:nth-child(3) .heading-info {
+  position: absolute;
+  top: 50%;
+  left: 47%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.heading-info .sub-heading {
+  font-size: 20px !important;
+}
+
+.carousel-control-next,
+.carousel-control-prev {
+  top: 50%;
+  transform: translateY(-50%);
+  width: 38px;
+  height: 38px;
+  background-color: var(--vegist-orange);
+  border: 2px solid transparent;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  transition: all 0.3s ease;
+}
+
+.carousel-control-prev {
+  left: 20px;
+}
+
+.carousel-control-next {
+  right: 20px;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  background-color: transparent;
+  border: 2px solid var(--vegist-orange);
+}
+
+.carousel-control-prev svg path,
+.carousel-control-next svg path {
+  transition: all 0.3s ease;
+}
+
+.carousel-control-prev:hover svg path,
+.carousel-control-next:hover svg path {
+  fill: var(--vegist-orange);
+}
+
+
+
+@media (max-width: 1200px) {
+  .hero-section {
+    height: 60vh;
+  }
+
+  .carousel-control-next,
+  .carousel-control-prev {
+    top: 50%;
+  }
+
+}
+
+@media (max-width: 992px) {
+  .heading-info .heading-lg {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    height: 40vh;
+  }
+
+
+  .heading-info {
+    margin-left: -2rem !important;
+  }
+
+  .heading-info .sub-heading {
+    font-size: 16px !important;
+  }
+
+  .heading-info .heading-lg {
+    font-size: 24px;
+  }
+
+  .heading-info .shop-btn {
+    padding: 8px 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .heading-info {
+    margin-left: 0 !important;
+  }
+}

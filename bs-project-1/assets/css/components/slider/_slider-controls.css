@@ -1,0 +1,42 @@
+.slider-arrows {
+  top: 50%;
+  left: 0;
+  width: 100%;
+  transform: translateY(-50%);
+  padding: 0 1rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.slider-prev,
+.slider-next {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.slider-prev:hover,
+.slider-next:hover {
+  background-color: #fff !important;
+  box-shadow: 0px 0px 12px 0px rgba(0, 0, 0, 0.1) !important;
+}
+
+.slider-prev:hover svg path,
+.slider-next:hover svg path {
+  fill: #f5ab1e;
+}
+
+/*  */
+.carousel-btn {
+  width: 6px;
+  height: 6px;
+  background-color: var(--vegist-orange);
+  transition: all 0.3s ease;
+}
+
+.carousel-btn.active {
+  background-color: #333;
+}
+
+.carousel-btn:hover {
+  background-color: #333;
+}

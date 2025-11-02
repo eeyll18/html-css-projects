@@ -1,0 +1,32 @@
+.bg-vegist-orange {
+  background-color: var(--vegist-orange) !important;
+  color: white;
+}
+
+.text-vegist-gray {
+  color: #6f6f6f !important;
+}
+
+.text-14 {
+  font-size: 14px !important;
+}
+
+.text-13{
+    font-size: 13px;
+}
+
+.text-11{
+    font-size: 11px;
+}
+
+.text-vegist-orange{
+  color: var(--vegist-orange);
+}
+
+.text-vegist-dark{
+  color: #333;
+}
+
+.dropdown-toggle::after {
+  display: none !important;
+}

@@ -1,0 +1,21 @@
+@keyframes pulse-color {
+  0% {
+    color: var(--vegist-orange);
+  }
+  50% {
+    color: #ffffff; 
+  }
+  100% {
+    color: var(--vegist-orange);
+  }
+}
+
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

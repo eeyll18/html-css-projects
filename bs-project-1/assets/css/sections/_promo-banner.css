@@ -1,0 +1,50 @@
+.promo-banner {
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100%;
+  width: 100%;
+  /* min-width: 460px; */
+  min-height: 320px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.banner-fruit {
+  background-image: url("../../images/banner-1.jpg");
+}
+
+.banner-vegetable {
+  background-image: url("../../images/banner-2.jpg");
+}
+
+.promo-banner:hover {
+  background-size: 105%;
+}
+
+.promo-banner .promo-content {
+  padding-top: 6rem !important;
+}
+
+.promo-banner .promo-content .shop-btn {
+  font-size: 14px;
+  padding: 10px 30px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.promo-banner .promo-content .shop-btn:hover {
+  background-color: transparent !important;
+  border: 2px solid var(--vegist-orange);
+  color: var(--vegist-orange);
+}
+
+@media (max-width: 600px) {
+  .promo-banner {
+    min-height: 30vh;
+  }
+
+  .promo-banner .promo-content {
+    padding-top: 4rem !important;
+  }
+}

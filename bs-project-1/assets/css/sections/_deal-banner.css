@@ -1,0 +1,40 @@
+.deal-banner {
+  background-image: url(../../images/dealbanner.webp);
+  height: 450px;
+  background-attachment: fixed;
+}
+
+.deal-banner .banner-content {
+  max-width: 427px;
+}
+
+.deal-banner .banner-countdown .countdown-day {
+  width: 70px;
+  height: 70px;
+}
+
+.deal-banner .banner-content .shop-btn {
+  font-size: 14px;
+  padding: 10px 30px;
+}
+
+.deal-banner .banner-countdown .countdown-day .fs-custom {
+  font-size: 12px;
+}
+
+@media (max-width: 1200px) {
+  .deal-banner {
+    height: 350px;
+    background-position: center top;
+  }
+}
+
+@media (max-width:768px) {
+    .deal-banner .banner-content .title-lg{
+        font-size: 18px;
+    }
+    .deal-banner .banner-countdown .countdown-day{
+        width: 60px;
+        height: 60px;
+    }
+}

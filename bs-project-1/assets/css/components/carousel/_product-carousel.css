@@ -1,0 +1,116 @@
+.product-area .product-slider .slider::-webkit-scrollbar {
+  display: none;
+}
+
+.product-area .product-slider .slider .slider-column {
+  flex-basis: 50%;
+}
+
+@media (min-width: 768px) {
+  .product-area .product-slider .slider .slider-column {
+    flex-basis: 33.3333%;
+  }
+}
+@media (min-width: 992px) {
+  .product-area .product-slider .slider .slider-column {
+    flex-basis: 25%;
+  }
+}
+
+.product-area .product-slider .item .product-image {
+  border-radius: 8px;
+}
+
+.product-area .product-slider .item .product-image .item-image-2 {
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+}
+.product-area .product-slider .item .product-image:hover .item-image-2 {
+  opacity: 1;
+}
+
+.product-area .product-slider .item .product-image .image-actions {
+  bottom: 20px;
+  transform: translateX(-50%);
+  opacity: 0;
+  transform: translate(-50%, 10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.product-area .product-slider .item .product-image .image-actions .btn-primary {
+  background-color: #fff;
+  border: none;
+  box-shadow: 0 0 10px #0000001a;
+}
+
+.product-area
+  .product-slider
+  .item
+  .product-image
+  .image-actions
+  .btn-primary:hover {
+  background-color: var(--vegist-orange);
+}
+
+.product-area
+  .product-slider
+  .item
+  .product-image
+  .image-actions
+  .btn-primary
+  svg
+  path {
+  transition: all 0.3s ease;
+}
+
+.product-area
+  .product-slider
+  .item
+  .product-image
+  .image-actions
+  .btn-primary:hover
+  svg
+  path {
+  fill: #fff;
+}
+
+.product-area .product-slider .item:hover .image-actions {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.product-area .product-slider .item .product-content .product-title a {
+  transition: all 0.3s ease;
+}
+.product-area .product-slider .item .product-content .product-title a:hover {
+  color: var(--vegist-orange);
+}
+
+
+
+.product-area .slider-arrows {
+  opacity: 1;
+}
+
+.product-area .slider-arrows .slider-prev {
+  left: -40px !important;
+}
+
+.product-area .slider-arrows .slider-next {
+  right: -20px !important;
+}
+
+.product-image .percent-count{
+  background-color: #e30514;
+  padding: 2px 10px;
+  border-radius: 50px;
+  color: #fff;
+  top: 5px;
+  right: 5px;
+}
+
+@media (max-width: 1200px) {
+  .product-area .product-slider .item .product-image .image-actions {
+    opacity: 1;
+  }
+}

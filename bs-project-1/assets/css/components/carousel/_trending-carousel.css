@@ -1,0 +1,121 @@
+@import url("../components/slider/_slider-controls.css");
+
+.trending-section .slider::-webkit-scrollbar {
+  display: none;
+}
+
+.trending-section .slider .item {
+  cursor: pointer;
+  flex: 0 0 100%;
+}
+@media (min-width: 576px) {
+  .trending-section .slider .item {
+    flex: 0 0 50%;
+  }
+}
+@media (min-width: 992px) {
+  .trending-section .slider .item {
+    flex: 0 0 33.3333%;
+  }
+}
+@media (min-width: 1200px) {
+  .trending-section .slider .item {
+    flex: 0 0 25%;
+  }
+}
+
+.trending-slider .slider .item .product-image {
+  border-radius: 8px;
+}
+
+.trending-slider .slider .item .product-image .item-image-2 {
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+}
+.trending-slider .slider .item .product-image:hover .item-image-2 {
+  opacity: 1;
+}
+
+.trending-slider .slider .item .product-image .image-actions {
+  bottom: 20px;
+  transform: translateX(-50%);
+  opacity: 0;
+  transform: translate(-50%, 10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.trending-slider .slider .item .product-image .image-actions .btn-primary {
+  background-color: #fff;
+  border: none;
+  box-shadow: 0 0 10px #0000001a;
+}
+
+.trending-slider
+  .slider
+  .item
+  .product-image
+  .image-actions
+  .btn-primary:hover {
+  background-color: var(--vegist-orange);
+}
+
+.trending-slider
+  .slider
+  .item
+  .product-image
+  .image-actions
+  .btn-primary
+  svg
+  path {
+  transition: all 0.3s ease;
+}
+
+.trending-slider
+  .slider
+  .item
+  .product-image
+  .image-actions
+  .btn-primary:hover
+  svg
+  path {
+  fill: #fff;
+}
+
+.trending-section .slider .item:hover .image-actions {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.trending-section .slider .item .product-content .product-title a {
+  transition: all 0.3s ease;
+}
+.trending-section .slider .item .product-content .product-title a:hover {
+  color: var(--vegist-orange);
+}
+
+/* <span class="price text-decoration-line-through text-vegist-gray text-14"
+                      >€44,00</span
+                    >
+                  <span class="percent-count sale-title text-white position-absolute z-5 text-13">32%</span> */
+
+.product-image .percent-count{
+  background-color: #e30514;
+  padding: 2px 10px;
+  border-radius: 50px;
+  color: #fff;
+  top: 5px;
+  right: 5px;
+}
+
+@media (max-width: 1200px) {
+  .trending-slider .slider .item .product-image .image-actions {
+    opacity: 1;
+  }
+
+  .trending-slider .slider-arrows {
+    opacity: 1;
+    padding: 0;
+  }
+}
+
+

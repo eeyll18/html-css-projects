@@ -1,27 +1,88 @@
 @use "../abstracts" as *;
 
 .header-section {
+  position: relative;
   background-color: $primary-bg-color;
   color: #fff;
   overflow-x: hidden;
 
   background-image: radial-gradient(
-    ellipse at 50% 43%,
-    #8c45ff66,
-    transparent 60%
-  );
+      ellipse at 50% 43%,
+      #8c45ff66,
+      transparent 60%
+    ),
+    url("../icons/header-circle-lg.svg"), url("../icons/header-circle-md.svg"),
+    url("../icons/header-circle-sm.svg");
   background-repeat: no-repeat;
+  background-position: 50% 43%, 50% 100%, 50% 80%, 50% 60%;
+  background-size: cover, 1000px auto, 700px auto, 400px auto;
+  background-repeat: no-repeat no-repeat no-repeat no-repeat;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 344px;
+    left: 26%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 10px;
+    background: url("../icons/header-circle-top-icon-inner.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.6;
+    z-index: 1;
+    pointer-events: none;
+
+    @media (max-width: $breakpoint-lg) {
+      left: 14%;
+    }
+
+    @media (max-width: $breakpoint-md) {
+      display: none;
+    }
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 340px;
+    left: 26%;
+    transform: translateX(-50%);
+    width: 21px;
+    height: 21px;
+    background: url("../icons/header-circle-top-icon-border.svg") no-repeat
+      center;
+    background-size: contain;
+    opacity: 0.6;
+    z-index: 1;
+    pointer-events: none;
+
+    @media (max-width: $breakpoint-lg) {
+      left: 14%;
+    }
+
+    @media (max-width: $breakpoint-md) {
+      display: none;
+    }
+  }
 
   @media (max-width: $breakpoint-lg) {
     background-image: radial-gradient(
-      ellipse at 50% 30%,
-      #8c45ff66,
-      transparent 60%
-    );
+        ellipse at 50% 30%,
+        #8c45ff66,
+        transparent 60%
+      ),
+      url("../icons/header-circle-lg.svg"), url("../icons/header-circle-md.svg"),
+      url("../icons/header-circle-sm.svg");
+    background-position: 50% 55%, 50% 50%, 50% 50%;
+    background-size: 780px auto, 380px auto, 540px auto;
+    background-repeat: no-repeat no-repeat no-repeat no-repeat;
   }
 
   @media (max-width: $breakpoint-md) {
-    background-image: none;
+    background-image: url("../icons/header-circle-lg.svg");
+    background-size: 390px auto;
+    background-position: 50% 90%;
   }
 
   .header-container {
@@ -39,6 +100,7 @@
 
     @media (max-width: $breakpoint-md) {
       padding: 90px 40px;
+      padding-bottom: 0;
     }
 
     .header-content {
@@ -158,14 +220,16 @@
       padding: 11px;
 
       box-shadow: 0px -19px 70px 0px #8c45ff66, 0px -20px 90px 10px #8c45ff40;
-      // overflow: hidden;
+      overflow: hidden;
+      max-height: 615px;
 
       .header-img {
+        position: relative;
         border: 1px solid #ffffff1a;
         border-radius: 8px;
         width: 100%;
         max-width: 1298px;
-        max-height: 893px;
+        max-height: 740px;
       }
 
       .header-image-overlay {
@@ -174,7 +238,7 @@
         // bottom: -50px;
         left: -3px;
         width: 100%;
-        height: 708px;
+        height: 228px;
         background: linear-gradient(
           180deg,
           rgba(0, 0, 0, 0) 3.8%,
@@ -183,6 +247,33 @@
 
         // TODO: overlay'ı responsive yap - shadowlarda responsive'de düzelecek
         @media (max-width: 800px) {
+          max-height: 266px;
+          bottom: -50px;
+          left: 0px;
+        }
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: -90px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 560px;
+        height: 560px;
+        // border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          #622a9a 0%,
+          rgba(156, 69, 255, 0.1) 50%,
+          rgba(156, 69, 255, 0) 80%
+        );
+        // backdrop-filter: blur(224px);
+        opacity: 0.4;
+        z-index: 2;
+        pointer-events: none;
+
+        @media (max-width:$breakpoint-md) {
           display: none;
         }
       }

@@ -1,0 +1,228 @@
+@import url("../utils/_animations.css");
+
+/* .main-header{
+  position: relative;   
+  z-index: 10;
+} */ /*hamburger menü çalışmıyordu onun için bs classı ile ekledik*/
+
+/* TODO: animasyon-pulse */
+
+.announcement-text .text-vegist-orange {
+  animation: pulse-color 1s infinite;
+}
+
+.logo-svg {
+  width: 107px;
+  height: 54px;
+}
+
+.favorite-badge,
+.shop-badge {
+  width: 20px;
+  height: 20px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transform: translateX(6px); /*sağ*/
+}
+
+.favorite-icon path,
+.shop-icon path {
+  transition: all 0.3s ease;
+}
+
+.favorite-icon:hover path,
+.shop-icon:hover path {
+  fill: var(--vegist-orange);
+}
+
+.search-bar .search-form {
+  width: 100%;
+  background-color: #fff;
+  border-radius: 50px;
+  border: 1px solid rgba(0, 0, 0, 10%);
+}
+
+.search-bar .form-control {
+  border: none;
+  width: 100%;
+}
+
+.search-bar .form-control:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.search-bar .form-control::placeholder {
+  font-size: 14px;
+  color: #6f6f6f;
+}
+
+.search-bar .input-group .btn {
+  z-index: 200;
+}
+
+.search-bar .input-group .btn:hover {
+  background-color: var(--vegist-orange);
+  border: none;
+}
+
+.search-bar .search-btn {
+  border: transparent; /*hover'da sıkıntı vardı ondan*/
+}
+
+.account .fs-acc,
+.account .user-svg path,
+.account .account-btn {
+  transition: all 0.3s ease;
+}
+
+.account .fs-acc:hover,
+.account .account-btn:hover {
+  color: var(--vegist-orange) !important;
+}
+
+.account:hover .user-svg path {
+  fill: var(--vegist-orange);
+}
+
+.hmbrgr-menu {
+  cursor: pointer;
+}
+
+/* navbar */
+
+.badge-hot {
+  background-color: #a81f1f !important;
+  font-size: 11px !important;
+  border-radius: 2px !important;
+  position: relative;
+}
+
+.badge-hot::before {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-left: 6px solid #a81f1f;
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+}
+
+.navbar .border-top {
+  border-color: #dee2e6 !important;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-item::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 50%;
+  transform: translateY(50%);
+  width: 1px;
+  height: 25px;
+  background: #05050517;
+}
+
+.nav-item:last-child::after {
+  display: none;
+  content: none;
+}
+
+.navbar .nav-link .link-title {
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.navbar .nav-item:hover .link-title {
+  color: var(--vegist-orange);
+}
+
+.navbar .nav-link svg path {
+  transition: all 0.3s ease;
+}
+
+.navbar .nav-link:hover svg path {
+  fill: var(--vegist-orange);
+}
+
+.hotline .hotline-info {
+  font-size: 14px;
+  color: #333;
+}
+
+.hotline .hotline-info .hotline-text {
+  font-weight: 600;
+}
+
+.hotline .hotline-info .phone {
+  transition: all 0.3s ease;
+}
+
+.hotline:hover .hotline-info .phone {
+  color: var(--vegist-orange);
+}
+
+/* dropdown */
+.navbar .dropdown-menu {
+  border: none;
+  border-radius: 0;
+  padding: 1rem 1.25rem;
+  margin-left: -20px;
+}
+
+.navbar .dropdown-menu .dropdown-item {
+  transition: all 0.3s ease;
+}
+
+.navbar .dropdown-menu .dropdown-item:hover {
+  background-color: transparent;
+  color: var(--vegist-orange);
+}
+
+.navbar .dropdown-menu .dropdown-item.dropdown-toggle svg path {
+  transition: all 0.3s ease;
+}
+
+.navbar .dropdown-menu .dropdown-item.dropdown-toggle:hover svg path {
+  fill: var(--vegist-orange);
+}
+
+.navbar .dropdown-menu .dropdowm-menu-title {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.navbar .dropdown-menu .dropdowm-menu-title:hover {
+  color: var(--vegist-orange);
+}
+
+.navbar .shop-menu .dropdown-item {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.offcanvas .offcanvas-body .nav-item::after {
+  display: none;
+}
+
+.offcanvas .offcanvas-body .nav-link .badge {
+  left: 80px !important;
+}
+
+.offcanvas .offcanvas-body .nav-link {
+  transition: all 0.3s ease;
+  border-bottom: 1px solid #ddd;
+}
+
+.offcanvas .offcanvas-body .nav-link:hover {
+  color: var(--vegist-orange);
+}
